@@ -1,0 +1,86 @@
+=== RUN   TestFixedManagementTargetsRejectUnroutableHosts
+=== RUN   TestFixedManagementTargetsRejectUnroutableHosts/127.0.0.1/32
+    rc7_review_test.go:20: unusable fixed management target accepted 127.0.0.1/32
+=== RUN   TestFixedManagementTargetsRejectUnroutableHosts/127.2.3.4/32
+    rc7_review_test.go:20: unusable fixed management target accepted 127.2.3.4/32
+=== RUN   TestFixedManagementTargetsRejectUnroutableHosts/::1/128
+    rc7_review_test.go:20: unusable fixed management target accepted ::1/128
+=== RUN   TestFixedManagementTargetsRejectUnroutableHosts/::ffff:127.0.0.1/128
+    rc7_review_test.go:20: unusable fixed management target accepted ::ffff:127.0.0.1/128
+=== RUN   TestFixedManagementTargetsRejectUnroutableHosts/169.254.1.1/32
+    rc7_review_test.go:20: unusable fixed management target accepted 169.254.1.1/32
+=== RUN   TestFixedManagementTargetsRejectUnroutableHosts/fe80::1/128
+    rc7_review_test.go:20: unusable fixed management target accepted fe80::1/128
+=== RUN   TestFixedManagementTargetsRejectUnroutableHosts/224.0.0.1/32
+    rc7_review_test.go:20: unusable fixed management target accepted 224.0.0.1/32
+=== RUN   TestFixedManagementTargetsRejectUnroutableHosts/ff02::1/128
+    rc7_review_test.go:20: unusable fixed management target accepted ff02::1/128
+=== RUN   TestFixedManagementTargetsRejectUnroutableHosts/255.255.255.255/32
+    rc7_review_test.go:20: unusable fixed management target accepted 255.255.255.255/32
+--- FAIL: TestFixedManagementTargetsRejectUnroutableHosts (0.00s)
+    --- FAIL: TestFixedManagementTargetsRejectUnroutableHosts/127.0.0.1/32 (0.00s)
+    --- FAIL: TestFixedManagementTargetsRejectUnroutableHosts/127.2.3.4/32 (0.00s)
+    --- FAIL: TestFixedManagementTargetsRejectUnroutableHosts/::1/128 (0.00s)
+    --- FAIL: TestFixedManagementTargetsRejectUnroutableHosts/::ffff:127.0.0.1/128 (0.00s)
+    --- FAIL: TestFixedManagementTargetsRejectUnroutableHosts/169.254.1.1/32 (0.00s)
+    --- FAIL: TestFixedManagementTargetsRejectUnroutableHosts/fe80::1/128 (0.00s)
+    --- FAIL: TestFixedManagementTargetsRejectUnroutableHosts/224.0.0.1/32 (0.00s)
+    --- FAIL: TestFixedManagementTargetsRejectUnroutableHosts/ff02::1/128 (0.00s)
+    --- FAIL: TestFixedManagementTargetsRejectUnroutableHosts/255.255.255.255/32 (0.00s)
+=== RUN   TestProtectRejectsUnroutableTargetWithoutChangingFiles
+=== RUN   TestProtectRejectsUnroutableTargetWithoutChangingFiles/127.0.0.1
+    rc7_review_test.go:41: protect saved an unusable fixed management target
+=== RUN   TestProtectRejectsUnroutableTargetWithoutChangingFiles/::1
+    rc7_review_test.go:41: protect saved an unusable fixed management target
+=== RUN   TestProtectRejectsUnroutableTargetWithoutChangingFiles/169.254.1.1
+    rc7_review_test.go:41: protect saved an unusable fixed management target
+=== RUN   TestProtectRejectsUnroutableTargetWithoutChangingFiles/fe80::1%eth0
+    rc7_review_test.go:41: protect saved an unusable fixed management target
+=== RUN   TestProtectRejectsUnroutableTargetWithoutChangingFiles/224.0.0.1
+    rc7_review_test.go:41: protect saved an unusable fixed management target
+=== RUN   TestProtectRejectsUnroutableTargetWithoutChangingFiles/ff02::1
+    rc7_review_test.go:41: protect saved an unusable fixed management target
+--- FAIL: TestProtectRejectsUnroutableTargetWithoutChangingFiles (0.02s)
+    --- FAIL: TestProtectRejectsUnroutableTargetWithoutChangingFiles/127.0.0.1 (0.00s)
+    --- FAIL: TestProtectRejectsUnroutableTargetWithoutChangingFiles/::1 (0.00s)
+    --- FAIL: TestProtectRejectsUnroutableTargetWithoutChangingFiles/169.254.1.1 (0.00s)
+    --- FAIL: TestProtectRejectsUnroutableTargetWithoutChangingFiles/fe80::1%eth0 (0.00s)
+    --- FAIL: TestProtectRejectsUnroutableTargetWithoutChangingFiles/224.0.0.1 (0.00s)
+    --- FAIL: TestProtectRejectsUnroutableTargetWithoutChangingFiles/ff02::1 (0.00s)
+=== RUN   TestSynchronousActivationRollbackConsumesSnapshot
+=== RUN   TestSynchronousActivationRollbackConsumesSnapshot/enable
+    rc7_review_test.go:98: completed synchronous rollback retained metadata /tmp/TestSynchronousActivationRollbackConsumesSnapshotenable3871780877/001/network-before.json <nil>
+=== RUN   TestSynchronousActivationRollbackConsumesSnapshot/upgrade
+    rc7_review_test.go:98: completed synchronous rollback retained metadata /tmp/TestSynchronousActivationRollbackConsumesSnapshotupgrade930738038/001/network-before.json <nil>
+--- FAIL: TestSynchronousActivationRollbackConsumesSnapshot (0.01s)
+    --- FAIL: TestSynchronousActivationRollbackConsumesSnapshot/enable (0.00s)
+    --- FAIL: TestSynchronousActivationRollbackConsumesSnapshot/upgrade (0.00s)
+=== RUN   TestIncompleteActivationRollbackRetainsRecoveryEvidence
+=== RUN   TestIncompleteActivationRollbackRetainsRecoveryEvidence/network-verification
+=== RUN   TestIncompleteActivationRollbackRetainsRecoveryEvidence/file-restore
+=== RUN   TestIncompleteActivationRollbackRetainsRecoveryEvidence/snapshot-removal
+    rc7_review_test.go:135: incomplete rollback discarded recovery evidence /tmp/TestIncompleteActivationRollbackRetainsRecoveryEvidencesnapshot1803706897/001/rollback.json stat /tmp/TestIncompleteActivationRollbackRetainsRecoveryEvidencesnapshot1803706897/001/rollback.json: no such file or directory
+--- FAIL: TestIncompleteActivationRollbackRetainsRecoveryEvidence (0.01s)
+    --- PASS: TestIncompleteActivationRollbackRetainsRecoveryEvidence/network-verification (0.00s)
+    --- PASS: TestIncompleteActivationRollbackRetainsRecoveryEvidence/file-restore (0.00s)
+    --- FAIL: TestIncompleteActivationRollbackRetainsRecoveryEvidence/snapshot-removal (0.00s)
+=== RUN   TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck
+=== RUN   TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/local-interface
+    rc7_review_test.go:173: bound IPv4 SSH rejected 管理回程源地址无效或地址族不一致
+=== RUN   TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/both-interface
+    rc7_review_test.go:173: bound IPv4 SSH rejected 管理回程目标不是有效 IP 地址
+=== RUN   TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/peer-interface
+    rc7_review_test.go:173: bound IPv4 SSH rejected 管理回程目标不是有效 IP 地址
+=== RUN   TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/mapped-interface
+    rc7_review_test.go:164: management route lost interface/family: -4 -j route get 198.51.100.7 from 192.0.2.1 ipproto tcp sport 2222 dport 54321; want -4 -j route get 198.51.100.7 from 192.0.2.1 oif eth0 ipproto tcp sport 2222 dport 54321
+    rc7_review_test.go:176: snapshot lost bound interface [{198.51.100.7 192.0.2.1 2222 54321 {eth0 192.0.2.254  }}]
+--- FAIL: TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck (0.00s)
+    --- FAIL: TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/local-interface (0.00s)
+    --- FAIL: TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/both-interface (0.00s)
+    --- FAIL: TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/peer-interface (0.00s)
+    --- FAIL: TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/mapped-interface (0.00s)
+=== RUN   TestBoundInterfaceRejectsMalformedOrConflictingScopes
+--- PASS: TestBoundInterfaceRejectsMalformedOrConflictingScopes (0.00s)
+FAIL
+exit status 1
+FAIL	example.org/lcg-go-single	0.039s

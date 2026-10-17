@@ -1,0 +1,17 @@
+=== RUN   TestConfirmRejectsInterruptedEnableBeforeReady
+=== RUN   TestConfirmRejectsInterruptedEnableBeforeReady/service
+    main_test.go:1021: incomplete activation accepted
+=== RUN   TestConfirmRejectsInterruptedEnableBeforeReady/before-state
+    main_test.go:1021: incomplete activation accepted
+=== RUN   TestConfirmRejectsInterruptedEnableBeforeReady/after-state
+    main_test.go:1021: incomplete activation accepted
+--- FAIL: TestConfirmRejectsInterruptedEnableBeforeReady (0.01s)
+    --- FAIL: TestConfirmRejectsInterruptedEnableBeforeReady/service (0.00s)
+    --- FAIL: TestConfirmRejectsInterruptedEnableBeforeReady/before-state (0.00s)
+    --- FAIL: TestConfirmRejectsInterruptedEnableBeforeReady/after-state (0.00s)
+=== RUN   TestConfirmStartupFailureRestoresPreviousPolicy
+    main_test.go:1037: previous startup flag not restored
+--- FAIL: TestConfirmStartupFailureRestoresPreviousPolicy (0.00s)
+FAIL
+exit status 1
+FAIL	example.org/lcg-go-single	0.011s

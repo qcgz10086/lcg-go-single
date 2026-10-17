@@ -1,0 +1,7 @@
+Go toolchain: go1.27.2 linux/amd64
+Core config loader: sing-box 1.12.12 official linux-amd64
+Actual TUN/nft/OpenRC/SSH integration: NOT RUN
+SO_MARK socket test: SKIPPED (operation not permitted)
+systemd-analyze verify: PASS (4 generated units, syntax only)
+sh -n install.sh: PASS
+go vet ./...: PASS

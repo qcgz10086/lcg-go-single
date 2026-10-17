@@ -1,0 +1,6 @@
+--- FAIL: TestMenuEOFAndSharedOperations (0.04s)
+    --- FAIL: TestMenuEOFAndSharedOperations/missing-node (0.01s)
+        rc6_misc_test.go:59: unknown node received no explanation
+FAIL
+FAIL	example.org/lcg-go-single	0.075s
+FAIL

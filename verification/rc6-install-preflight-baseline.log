@@ -1,0 +1,183 @@
+Baseline rc5 tests with test-only id reporting 1235 (process uid remains 0)
+Exit=1
+test_active_upgrade_confirmation_preserves_startup_policy (__main__.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) ... 
+  test_active_upgrade_confirmation_preserves_startup_policy (__main__.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='debian', enabled=False) ... FAIL
+  test_active_upgrade_confirmation_preserves_startup_policy (__main__.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='debian', enabled=True) ... FAIL
+  test_active_upgrade_confirmation_preserves_startup_policy (__main__.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='alpine', enabled=False) ... FAIL
+  test_active_upgrade_confirmation_preserves_startup_policy (__main__.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='alpine', enabled=True) ... FAIL
+test_failed_active_upgrade_restores_running_service (__main__.InstallerTests.test_failed_active_upgrade_restores_running_service) ... ok
+test_failed_new_watchdog_start_restores_migrated_timer (__main__.InstallerTests.test_failed_new_watchdog_start_restores_migrated_timer) ... ok
+test_failed_upgrade_restores_old_files_and_watchdog (__main__.InstallerTests.test_failed_upgrade_restores_old_files_and_watchdog) ... ok
+test_first_install_stays_disabled (__main__.InstallerTests.test_first_install_stays_disabled) ... 
+  test_first_install_stays_disabled (__main__.InstallerTests.test_first_install_stays_disabled) (osname='debian') ... FAIL
+  test_first_install_stays_disabled (__main__.InstallerTests.test_first_install_stays_disabled) (osname='alpine') ... FAIL
+test_rc1_timer_migration_and_failed_upgrade_restore (__main__.InstallerTests.test_rc1_timer_migration_and_failed_upgrade_restore) ... 
+  test_rc1_timer_migration_and_failed_upgrade_restore (__main__.InstallerTests.test_rc1_timer_migration_and_failed_upgrade_restore) (fail=False) ... FAIL
+test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) ... 
+  test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=False, enabled=True) ... FAIL
+  test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=True, enabled=False) ... FAIL
+  test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=True, enabled=True) ... FAIL
+  test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=False, enabled=True) ... FAIL
+  test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=True, enabled=False) ... FAIL
+  test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=True, enabled=True) ... FAIL
+
+======================================================================
+FAIL: test_active_upgrade_confirmation_preserves_startup_policy (__main__.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='debian', enabled=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 143, in test_active_upgrade_confirmation_preserves_startup_policy
+    with self.subTest(osname=osname,enabled=enabled):self.run_case(osname,True,True,enabled,confirm_after=True)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 105, in run_case
+    self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+AssertionError: 1 != 0 : 请以 root 运行 install.sh
+
+
+======================================================================
+FAIL: test_active_upgrade_confirmation_preserves_startup_policy (__main__.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='debian', enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 143, in test_active_upgrade_confirmation_preserves_startup_policy
+    with self.subTest(osname=osname,enabled=enabled):self.run_case(osname,True,True,enabled,confirm_after=True)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 105, in run_case
+    self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+AssertionError: 1 != 0 : 请以 root 运行 install.sh
+
+
+======================================================================
+FAIL: test_active_upgrade_confirmation_preserves_startup_policy (__main__.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='alpine', enabled=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 143, in test_active_upgrade_confirmation_preserves_startup_policy
+    with self.subTest(osname=osname,enabled=enabled):self.run_case(osname,True,True,enabled,confirm_after=True)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 105, in run_case
+    self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+AssertionError: 1 != 0 : 请以 root 运行 install.sh
+
+
+======================================================================
+FAIL: test_active_upgrade_confirmation_preserves_startup_policy (__main__.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='alpine', enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 143, in test_active_upgrade_confirmation_preserves_startup_policy
+    with self.subTest(osname=osname,enabled=enabled):self.run_case(osname,True,True,enabled,confirm_after=True)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 105, in run_case
+    self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+AssertionError: 1 != 0 : 请以 root 运行 install.sh
+
+
+======================================================================
+FAIL: test_first_install_stays_disabled (__main__.InstallerTests.test_first_install_stays_disabled) (osname='debian')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 124, in test_first_install_stays_disabled
+    with self.subTest(osname=osname):self.run_case(osname)
+                                     ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 105, in run_case
+    self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+AssertionError: 1 != 0 : 请以 root 运行 install.sh
+
+
+======================================================================
+FAIL: test_first_install_stays_disabled (__main__.InstallerTests.test_first_install_stays_disabled) (osname='alpine')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 124, in test_first_install_stays_disabled
+    with self.subTest(osname=osname):self.run_case(osname)
+                                     ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 105, in run_case
+    self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+AssertionError: 1 != 0 : 请以 root 运行 install.sh
+
+
+======================================================================
+FAIL: test_rc1_timer_migration_and_failed_upgrade_restore (__main__.InstallerTests.test_rc1_timer_migration_and_failed_upgrade_restore) (fail=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 137, in test_rc1_timer_migration_and_failed_upgrade_restore
+    with self.subTest(fail=fail):self.run_case('debian',True,False,True,fail,False,True)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 105, in run_case
+    self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+AssertionError: 1 != 0 : 请以 root 运行 install.sh
+
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=False, enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 128, in test_upgrade_preserves_enabled_and_active_flags
+    with self.subTest(osname=osname,active=active,enabled=enabled):self.run_case(osname,True,active,enabled)
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 105, in run_case
+    self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+AssertionError: 1 != 0 : 请以 root 运行 install.sh
+
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=True, enabled=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 128, in test_upgrade_preserves_enabled_and_active_flags
+    with self.subTest(osname=osname,active=active,enabled=enabled):self.run_case(osname,True,active,enabled)
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 105, in run_case
+    self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+AssertionError: 1 != 0 : 请以 root 运行 install.sh
+
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=True, enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 128, in test_upgrade_preserves_enabled_and_active_flags
+    with self.subTest(osname=osname,active=active,enabled=enabled):self.run_case(osname,True,active,enabled)
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 105, in run_case
+    self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+AssertionError: 1 != 0 : 请以 root 运行 install.sh
+
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=False, enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 128, in test_upgrade_preserves_enabled_and_active_flags
+    with self.subTest(osname=osname,active=active,enabled=enabled):self.run_case(osname,True,active,enabled)
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 105, in run_case
+    self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+AssertionError: 1 != 0 : 请以 root 运行 install.sh
+
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=True, enabled=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 128, in test_upgrade_preserves_enabled_and_active_flags
+    with self.subTest(osname=osname,active=active,enabled=enabled):self.run_case(osname,True,active,enabled)
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 105, in run_case
+    self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+AssertionError: 1 != 0 : 请以 root 运行 install.sh
+
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=True, enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 128, in test_upgrade_preserves_enabled_and_active_flags
+    with self.subTest(osname=osname,active=active,enabled=enabled):self.run_case(osname,True,active,enabled)
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single-rc5-backup/tests/test_install.py", line 105, in run_case
+    self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
+AssertionError: 1 != 0 : 请以 root 运行 install.sh
+
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.222s
+
+FAILED (failures=13)

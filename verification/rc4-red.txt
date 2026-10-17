@@ -1,0 +1,35 @@
+=== RUN   TestDisabledUpgradeConfirmThenReboot
+=== RUN   TestDisabledUpgradeConfirmThenReboot/alpine=false/watchdog
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+确认成功；开机启动: false（升级保留原策略）。
+    main_test.go:1601: stopped boot must not run proxy health probes
+=== RUN   TestDisabledUpgradeConfirmThenReboot/alpine=false/offline-command
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+确认成功；开机启动: false（升级保留原策略）。
+    main_test.go:1608: first offline command refused 持久状态仍为启用，先 disable / recover；API失联不能视为已停止
+=== RUN   TestDisabledUpgradeConfirmThenReboot/alpine=true/watchdog
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+确认成功；开机启动: false（升级保留原策略）。
+    main_test.go:1601: stopped boot must not run proxy health probes
+=== RUN   TestDisabledUpgradeConfirmThenReboot/alpine=true/offline-command
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+确认成功；开机启动: false（升级保留原策略）。
+    main_test.go:1608: first offline command refused 持久状态仍为启用，先 disable / recover；API失联不能视为已停止
+--- FAIL: TestDisabledUpgradeConfirmThenReboot (0.01s)
+    --- FAIL: TestDisabledUpgradeConfirmThenReboot/alpine=false/watchdog (0.00s)
+    --- FAIL: TestDisabledUpgradeConfirmThenReboot/alpine=false/offline-command (0.00s)
+    --- FAIL: TestDisabledUpgradeConfirmThenReboot/alpine=true/watchdog (0.00s)
+    --- FAIL: TestDisabledUpgradeConfirmThenReboot/alpine=true/offline-command (0.00s)
+=== RUN   TestLegacyDisabledBootStateReconcilesFromSnapshot
+    main_test.go:1634: rc3 legacy active state not reconciled <nil>
+--- FAIL: TestLegacyDisabledBootStateReconcilesFromSnapshot (0.00s)
+=== RUN   TestBootReconciliationStateWriteFailureRetries
+    main_test.go:1726: reconciliation write failure not reported
+--- FAIL: TestBootReconciliationStateWriteFailureRetries (0.00s)
+=== RUN   TestConfirmExplicitlyWarnsAboutSSHProof
+确认成功；开机启动: true（升级保留原策略）。
+    main_test.go:1764: missing SSH verification warning 警告 
+--- FAIL: TestConfirmExplicitlyWarnsAboutSSHProof (0.00s)
+FAIL
+exit status 1
+FAIL	example.org/lcg-go-single	0.021s

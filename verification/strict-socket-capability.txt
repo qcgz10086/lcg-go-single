@@ -1,0 +1,6 @@
+Expected gating failure in this container; this proves required checks do not skip.
+--- FAIL: TestMarkedControlResolverAvoidsSystemStub (0.00s)
+    main_test.go:612: SO_MARK required in VM integration dial udp4 1.1.1.1:53: operation not permitted
+FAIL
+FAIL	example.org/lcg-go-single	0.004s
+FAIL

@@ -1,0 +1,8 @@
+--- FAIL: TestExplicitRecoveryStopsEvenWithCorruptState (0.01s)
+    --- FAIL: TestExplicitRecoveryStopsEvenWithCorruptState/false (0.00s)
+        rc6_lifecycle_test.go:278: corrupt state prevented emergency shutdown unexpected end of JSON input
+    --- FAIL: TestExplicitRecoveryStopsEvenWithCorruptState/true (0.00s)
+        rc6_lifecycle_test.go:278: corrupt state prevented emergency shutdown unexpected end of JSON input
+FAIL
+FAIL	example.org/lcg-go-single	0.014s
+FAIL

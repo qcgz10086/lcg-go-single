@@ -1,0 +1,7 @@
+=== RUN   TestConfirmCannotCommitAfterSlowStartupOperation
+确认成功；开机启动: true（升级保留原策略）。
+    main_test.go:1085: confirmation committed after deadline
+--- FAIL: TestConfirmCannotCommitAfterSlowStartupOperation (1.10s)
+FAIL
+exit status 1
+FAIL	example.org/lcg-go-single	1.108s

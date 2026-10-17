@@ -1,0 +1,81 @@
+=== RUN   TestConfirmRejectsInterruptedSwitch
+=== RUN   TestConfirmRejectsInterruptedSwitch/api
+    main_test.go:749: unfinished switch accepted by confirm
+=== RUN   TestConfirmRejectsInterruptedSwitch/config
+    main_test.go:749: unfinished switch accepted by confirm
+=== RUN   TestConfirmRejectsInterruptedSwitch/state
+    main_test.go:749: unfinished switch accepted by confirm
+--- FAIL: TestConfirmRejectsInterruptedSwitch (0.01s)
+    --- FAIL: TestConfirmRejectsInterruptedSwitch/api (0.00s)
+    --- FAIL: TestConfirmRejectsInterruptedSwitch/config (0.00s)
+    --- FAIL: TestConfirmRejectsInterruptedSwitch/state (0.00s)
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/#00
+    main_test.go:761: unsafe transaction accepted 
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/switch
+    main_test.go:761: unsafe transaction accepted switch
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/offline
+    main_test.go:761: unsafe transaction accepted offline
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/unknown
+    main_test.go:761: unsafe transaction accepted unknown
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/enable
+    main_test.go:761: unsafe transaction accepted enable
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/upgrade
+    main_test.go:761: unsafe transaction accepted upgrade
+--- FAIL: TestConfirmRejectsUnsupportedOrUnreadyTransactions (0.01s)
+    --- FAIL: TestConfirmRejectsUnsupportedOrUnreadyTransactions/#00 (0.00s)
+    --- FAIL: TestConfirmRejectsUnsupportedOrUnreadyTransactions/switch (0.00s)
+    --- FAIL: TestConfirmRejectsUnsupportedOrUnreadyTransactions/offline (0.00s)
+    --- FAIL: TestConfirmRejectsUnsupportedOrUnreadyTransactions/unknown (0.00s)
+    --- FAIL: TestConfirmRejectsUnsupportedOrUnreadyTransactions/enable (0.00s)
+    --- FAIL: TestConfirmRejectsUnsupportedOrUnreadyTransactions/upgrade (0.00s)
+=== RUN   TestPendingConfirmRevalidatesRuntime
+=== RUN   TestPendingConfirmRevalidatesRuntime/selector
+    main_test.go:781: confirmation ignored drift selector
+=== RUN   TestPendingConfirmRevalidatesRuntime/config
+    main_test.go:781: confirmation ignored drift config
+=== RUN   TestPendingConfirmRevalidatesRuntime/inactive
+    main_test.go:781: confirmation ignored drift inactive
+=== RUN   TestPendingConfirmRevalidatesRuntime/host
+    main_test.go:781: confirmation ignored drift host
+=== RUN   TestPendingConfirmRevalidatesRuntime/routes
+=== RUN   TestPendingConfirmRevalidatesRuntime/missing-ip
+    main_test.go:781: confirmation ignored drift missing-ip
+--- FAIL: TestPendingConfirmRevalidatesRuntime (0.01s)
+    --- FAIL: TestPendingConfirmRevalidatesRuntime/selector (0.00s)
+    --- FAIL: TestPendingConfirmRevalidatesRuntime/config (0.00s)
+    --- FAIL: TestPendingConfirmRevalidatesRuntime/inactive (0.00s)
+    --- FAIL: TestPendingConfirmRevalidatesRuntime/host (0.00s)
+    --- PASS: TestPendingConfirmRevalidatesRuntime/routes (0.00s)
+    --- FAIL: TestPendingConfirmRevalidatesRuntime/missing-ip (0.00s)
+=== RUN   TestAlreadyConfirmedRevalidatesRuntime
+=== RUN   TestAlreadyConfirmedRevalidatesRuntime/host
+已确认，运行选择、持久化配置及开机自启一致。无需重复确认。
+    main_test.go:796: idempotent confirm ignored drift host
+=== RUN   TestAlreadyConfirmedRevalidatesRuntime/routes
+已确认，运行选择、持久化配置及开机自启一致。无需重复确认。
+    main_test.go:796: idempotent confirm ignored drift routes
+=== RUN   TestAlreadyConfirmedRevalidatesRuntime/missing-ip
+已确认，运行选择、持久化配置及开机自启一致。无需重复确认。
+    main_test.go:796: idempotent confirm ignored drift missing-ip
+--- FAIL: TestAlreadyConfirmedRevalidatesRuntime (0.00s)
+    --- FAIL: TestAlreadyConfirmedRevalidatesRuntime/host (0.00s)
+    --- FAIL: TestAlreadyConfirmedRevalidatesRuntime/routes (0.00s)
+    --- FAIL: TestAlreadyConfirmedRevalidatesRuntime/missing-ip (0.00s)
+=== RUN   TestUpgradeConfirmPreservesBootPolicy
+=== RUN   TestUpgradeConfirmPreservesBootPolicy/alpine=false/enabled=false
+    main_test.go:826: upgrade activation failed 未知命令 "upgrade-enable"
+=== RUN   TestUpgradeConfirmPreservesBootPolicy/alpine=false/enabled=true
+    main_test.go:826: upgrade activation failed 未知命令 "upgrade-enable"
+=== RUN   TestUpgradeConfirmPreservesBootPolicy/alpine=true/enabled=false
+    main_test.go:826: upgrade activation failed 未知命令 "upgrade-enable"
+=== RUN   TestUpgradeConfirmPreservesBootPolicy/alpine=true/enabled=true
+    main_test.go:826: upgrade activation failed 未知命令 "upgrade-enable"
+--- FAIL: TestUpgradeConfirmPreservesBootPolicy (0.00s)
+    --- FAIL: TestUpgradeConfirmPreservesBootPolicy/alpine=false/enabled=false (0.00s)
+    --- FAIL: TestUpgradeConfirmPreservesBootPolicy/alpine=false/enabled=true (0.00s)
+    --- FAIL: TestUpgradeConfirmPreservesBootPolicy/alpine=true/enabled=false (0.00s)
+    --- FAIL: TestUpgradeConfirmPreservesBootPolicy/alpine=true/enabled=true (0.00s)
+FAIL
+exit status 1
+FAIL	example.org/lcg-go-single	0.031s

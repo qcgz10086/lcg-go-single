@@ -1,0 +1,12 @@
+--- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints (0.02s)
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/ip_-N_-4_route_show_table_all/recovery (0.00s)
+        network_safety_test.go:178: inspection failure lost available network observations <nil>
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/ip_-N_-6_rule_show/recovery (0.00s)
+        network_safety_test.go:178: inspection failure lost available network observations <nil>
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/ip_-N_-6_route_show_table_all/recovery (0.00s)
+        network_safety_test.go:178: inspection failure lost available network observations <nil>
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/nft_list_ruleset/recovery (0.00s)
+        network_safety_test.go:178: inspection failure lost available network observations <nil>
+FAIL
+FAIL	example.org/lcg-go-single	0.026s
+FAIL

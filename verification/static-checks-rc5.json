@@ -1,0 +1,42 @@
+[
+  {
+    "command": [
+      "/workspace/scratch/094dfaadbad0/tooling/go/bin/go",
+      "vet",
+      "./..."
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "sh",
+      "-n",
+      "install.sh",
+      "tests/vm_acceptance.sh"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "file",
+      "dist/lcg-linux-amd64",
+      "dist/lcg-linux-arm64"
+    ],
+    "exit_code": 0,
+    "output": "dist/lcg-linux-amd64: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, Go BuildID=Ocz_1kvwy1yX96ikX88X/O5uaSRa7tWjxt526H7tn/0peCAW1VKRMbJfoY_P0-/Op9dNvy88fTggbYg0X0w, BuildID[sha1]=d3da864ab6995b7bac6a143d596771c0da53d18e, stripped\ndist/lcg-linux-arm64: ELF 64-bit LSB executable, ARM aarch64, version 1 (SYSV), statically linked, Go BuildID=xXIC1TQjg7BcbTbeu-P7/U6221VN3FD-gFL2SWf-p/0JQMkIkc2tVqdtutRDBz/MRL6lqNakNVP45ne-5NF, BuildID[sha1]=516a49c4b5c5f92b9ffcc1296a921b7c0a2c82ec, stripped\n"
+  },
+  {
+    "command": [
+      "dist/lcg-linux-amd64",
+      "version"
+    ],
+    "exit_code": 0,
+    "output": "LCG Go Single v1.1.0-rc5\n"
+  },
+  {
+    "command": "PyYAML parse CI workflow",
+    "exit_code": 0
+  }
+]

@@ -1,0 +1,73 @@
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+--- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints (0.05s)
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/null-link-json/recovery (0.00s)
+        network_safety_test.go:176: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/null-link-json/reconcile (0.00s)
+        network_safety_test.go:176: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/null-link-json/offline (0.00s)
+        network_safety_test.go:176: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/null-link-json/capture (0.00s)
+        network_safety_test.go:176: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/nameless-link-json/recovery (0.00s)
+        network_safety_test.go:176: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/nameless-link-json/reconcile (0.00s)
+        network_safety_test.go:176: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/nameless-link-json/offline (0.00s)
+        network_safety_test.go:176: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/nameless-link-json/capture (0.00s)
+        network_safety_test.go:176: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/empty-ifname-json/recovery (0.00s)
+        network_safety_test.go:176: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/empty-ifname-json/reconcile (0.00s)
+        network_safety_test.go:176: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/empty-ifname-json/offline (0.00s)
+        network_safety_test.go:176: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/empty-ifname-json/capture (0.00s)
+        network_safety_test.go:176: unknown network state accepted
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+--- FAIL: TestUnreservedThirdPartyResourcesRemainUsable (0.02s)
+    --- FAIL: TestUnreservedThirdPartyResourcesRemainUsable/lcg-tunnel/recovery (0.00s)
+        network_safety_test.go:198: unreserved third-party resource blocked 原生网络恢复未通过，保留恢复记录供watchdog重试；控制台检查 /tmp/TestUnreservedThirdPartyResourcesRemainUsablelcg-tunnelrecover569207038/001/recovery-check.json: 保留网络资源冲突（段 0），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tunnel lookup 77
+            保留网络资源冲突（段 1），归属不明时不删除，请从控制台检查: default dev lcg-tunnel table 20220
+            保留网络资源冲突（段 2），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tunnel lookup 77
+            保留网络资源冲突（段 3），归属不明时不删除，请从控制台检查: default dev lcg-tunnel table 77
+    --- FAIL: TestUnreservedThirdPartyResourcesRemainUsable/lcg-tunnel/reconcile (0.00s)
+        network_safety_test.go:198: unreserved third-party resource blocked 开机状态协调未通过，请 recover: 保留网络资源冲突（段 0），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tunnel lookup 77
+            保留网络资源冲突（段 1），归属不明时不删除，请从控制台检查: default dev lcg-tunnel table 20220
+            保留网络资源冲突（段 2），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tunnel lookup 77
+            保留网络资源冲突（段 3），归属不明时不删除，请从控制台检查: default dev lcg-tunnel table 77
+    --- FAIL: TestUnreservedThirdPartyResourcesRemainUsable/lcg-tunnel/offline (0.00s)
+        network_safety_test.go:198: unreserved third-party resource blocked 保留网络资源冲突（段 0），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tunnel lookup 77
+            保留网络资源冲突（段 1），归属不明时不删除，请从控制台检查: default dev lcg-tunnel table 20220
+            保留网络资源冲突（段 2），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tunnel lookup 77
+            保留网络资源冲突（段 3），归属不明时不删除，请从控制台检查: default dev lcg-tunnel table 77
+    --- FAIL: TestUnreservedThirdPartyResourcesRemainUsable/lcg-tunnel/capture (0.00s)
+        network_safety_test.go:198: unreserved third-party resource blocked 保留网络资源冲突（段 0），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tunnel lookup 77
+            保留网络资源冲突（段 1），归属不明时不删除，请从控制台检查: default dev lcg-tunnel table 20220
+            保留网络资源冲突（段 2），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tunnel lookup 77
+            保留网络资源冲突（段 3），归属不明时不删除，请从控制台检查: default dev lcg-tunnel table 77
+    --- FAIL: TestUnreservedThirdPartyResourcesRemainUsable/lcg-tun2/recovery (0.00s)
+        network_safety_test.go:198: unreserved third-party resource blocked 原生网络恢复未通过，保留恢复记录供watchdog重试；控制台检查 /tmp/TestUnreservedThirdPartyResourcesRemainUsablelcg-tun2recovery4044023392/001/recovery-check.json: 保留网络资源冲突（段 0），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tun2 lookup 77
+            保留网络资源冲突（段 1），归属不明时不删除，请从控制台检查: default dev lcg-tun2 table 20220
+            保留网络资源冲突（段 2），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tun2 lookup 77
+            保留网络资源冲突（段 3），归属不明时不删除，请从控制台检查: default dev lcg-tun2 table 77
+    --- FAIL: TestUnreservedThirdPartyResourcesRemainUsable/lcg-tun2/reconcile (0.00s)
+        network_safety_test.go:198: unreserved third-party resource blocked 开机状态协调未通过，请 recover: 保留网络资源冲突（段 0），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tun2 lookup 77
+            保留网络资源冲突（段 1），归属不明时不删除，请从控制台检查: default dev lcg-tun2 table 20220
+            保留网络资源冲突（段 2），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tun2 lookup 77
+            保留网络资源冲突（段 3），归属不明时不删除，请从控制台检查: default dev lcg-tun2 table 77
+    --- FAIL: TestUnreservedThirdPartyResourcesRemainUsable/lcg-tun2/offline (0.00s)
+        network_safety_test.go:198: unreserved third-party resource blocked 保留网络资源冲突（段 0），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tun2 lookup 77
+            保留网络资源冲突（段 1），归属不明时不删除，请从控制台检查: default dev lcg-tun2 table 20220
+            保留网络资源冲突（段 2），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tun2 lookup 77
+            保留网络资源冲突（段 3），归属不明时不删除，请从控制台检查: default dev lcg-tun2 table 77
+    --- FAIL: TestUnreservedThirdPartyResourcesRemainUsable/lcg-tun2/capture (0.00s)
+        network_safety_test.go:198: unreserved third-party resource blocked 保留网络资源冲突（段 0），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tun2 lookup 77
+            保留网络资源冲突（段 1），归属不明时不删除，请从控制台检查: default dev lcg-tun2 table 20220
+            保留网络资源冲突（段 2），归属不明时不删除，请从控制台检查: 600: from all iif lcg-tun2 lookup 77
+            保留网络资源冲突（段 3），归属不明时不删除，请从控制台检查: default dev lcg-tun2 table 77
+FAIL
+FAIL	example.org/lcg-go-single	0.073s
+FAIL

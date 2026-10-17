@@ -1,0 +1,49 @@
+FFFF
+======================================================================
+FAIL: test_active_upgrade_confirmation_preserves_startup_policy (__main__.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='debian', enabled=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 143, in test_active_upgrade_confirmation_preserves_startup_policy
+    with self.subTest(osname=osname,enabled=enabled):self.run_case(osname,True,True,enabled,confirm_after=True)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 115, in run_case
+    self.assertIn(['lcg','upgrade-enable','yes' if enabled else 'no'],actual['log'])
+AssertionError: ['lcg', 'upgrade-enable', 'no'] not found in [['apt-get', 'update'], ['apt-get', 'install', '-y', 'ca-certificates', 'curl', 'iproute2', 'nftables'], ['systemctl', 'is-active', '--quiet', 'lcg-go-rollback.timer'], ['systemctl', 'is-enabled', '--quiet', 'lcg-go-rollback.timer'], ['systemctl', 'is-active', '--quiet', 'lcg-go-watchdog.service'], ['systemctl', 'is-enabled', '--quiet', 'lcg-go-watchdog.service'], ['systemctl', 'is-active', '--quiet', 'lcg-go'], ['systemctl', 'is-enabled', '--quiet', 'lcg-go'], ['systemctl', 'is-active', '--quiet', 'lcg-go-bot'], ['systemctl', 'is-enabled', '--quiet', 'lcg-go-bot'], ['systemctl', 'stop', 'lcg-go'], ['lcg-linux-amd64', 'recover'], ['lcg-linux-amd64', 'doctor'], ['systemctl', 'daemon-reload'], ['systemctl', 'enable', 'lcg-go-watchdog.service'], ['systemctl', 'is-active', '--quiet', 'lcg-go-watchdog.service'], ['systemctl', 'start', 'lcg-go-watchdog.service'], ['lcg', 'init'], ['systemctl', 'disable', 'lcg-go'], ['systemctl', 'disable', 'lcg-go-bot'], ['lcg', 'enable']]
+
+======================================================================
+FAIL: test_active_upgrade_confirmation_preserves_startup_policy (__main__.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='debian', enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 143, in test_active_upgrade_confirmation_preserves_startup_policy
+    with self.subTest(osname=osname,enabled=enabled):self.run_case(osname,True,True,enabled,confirm_after=True)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 115, in run_case
+    self.assertIn(['lcg','upgrade-enable','yes' if enabled else 'no'],actual['log'])
+AssertionError: ['lcg', 'upgrade-enable', 'yes'] not found in [['apt-get', 'update'], ['apt-get', 'install', '-y', 'ca-certificates', 'curl', 'iproute2', 'nftables'], ['systemctl', 'is-active', '--quiet', 'lcg-go-rollback.timer'], ['systemctl', 'is-enabled', '--quiet', 'lcg-go-rollback.timer'], ['systemctl', 'is-active', '--quiet', 'lcg-go-watchdog.service'], ['systemctl', 'is-enabled', '--quiet', 'lcg-go-watchdog.service'], ['systemctl', 'is-active', '--quiet', 'lcg-go'], ['systemctl', 'is-enabled', '--quiet', 'lcg-go'], ['systemctl', 'is-active', '--quiet', 'lcg-go-bot'], ['systemctl', 'is-enabled', '--quiet', 'lcg-go-bot'], ['systemctl', 'stop', 'lcg-go'], ['lcg-linux-amd64', 'recover'], ['lcg-linux-amd64', 'doctor'], ['systemctl', 'daemon-reload'], ['systemctl', 'enable', 'lcg-go-watchdog.service'], ['systemctl', 'is-active', '--quiet', 'lcg-go-watchdog.service'], ['systemctl', 'start', 'lcg-go-watchdog.service'], ['lcg', 'init'], ['systemctl', 'enable', 'lcg-go'], ['systemctl', 'disable', 'lcg-go-bot'], ['lcg', 'enable']]
+
+======================================================================
+FAIL: test_active_upgrade_confirmation_preserves_startup_policy (__main__.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='alpine', enabled=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 143, in test_active_upgrade_confirmation_preserves_startup_policy
+    with self.subTest(osname=osname,enabled=enabled):self.run_case(osname,True,True,enabled,confirm_after=True)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 115, in run_case
+    self.assertIn(['lcg','upgrade-enable','yes' if enabled else 'no'],actual['log'])
+AssertionError: ['lcg', 'upgrade-enable', 'no'] not found in [['apk', 'add', '--no-cache', 'sing-box', 'iproute2', 'nftables', 'curl', 'ca-certificates'], ['rc-service', 'lcg-go-watchdog', 'status'], ['rc-update', 'show', 'default'], ['rc-service', 'lcg-go', 'status'], ['rc-update', 'show', 'default'], ['rc-service', 'lcg-go-bot', 'status'], ['rc-update', 'show', 'default'], ['rc-service', 'lcg-go', 'stop'], ['lcg-linux-amd64', 'recover'], ['lcg-linux-amd64', 'doctor'], ['rc-update', 'add', 'lcg-go-watchdog', 'default'], ['rc-service', 'lcg-go-watchdog', 'status'], ['rc-service', 'lcg-go-watchdog', 'start'], ['lcg', 'init'], ['rc-update', 'show', 'default'], ['rc-update', 'show', 'default'], ['lcg', 'enable']]
+
+======================================================================
+FAIL: test_active_upgrade_confirmation_preserves_startup_policy (__main__.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='alpine', enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 143, in test_active_upgrade_confirmation_preserves_startup_policy
+    with self.subTest(osname=osname,enabled=enabled):self.run_case(osname,True,True,enabled,confirm_after=True)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 115, in run_case
+    self.assertIn(['lcg','upgrade-enable','yes' if enabled else 'no'],actual['log'])
+AssertionError: ['lcg', 'upgrade-enable', 'yes'] not found in [['apk', 'add', '--no-cache', 'sing-box', 'iproute2', 'nftables', 'curl', 'ca-certificates'], ['rc-service', 'lcg-go-watchdog', 'status'], ['rc-update', 'show', 'default'], ['rc-service', 'lcg-go', 'status'], ['rc-update', 'show', 'default'], ['rc-service', 'lcg-go-bot', 'status'], ['rc-update', 'show', 'default'], ['rc-service', 'lcg-go', 'stop'], ['lcg-linux-amd64', 'recover'], ['lcg-linux-amd64', 'doctor'], ['rc-update', 'add', 'lcg-go-watchdog', 'default'], ['rc-service', 'lcg-go-watchdog', 'status'], ['rc-service', 'lcg-go-watchdog', 'start'], ['lcg', 'init'], ['rc-update', 'add', 'lcg-go', 'default'], ['rc-update', 'show', 'default'], ['lcg', 'enable']]
+
+----------------------------------------------------------------------
+Ran 1 test in 1.919s
+
+FAILED (failures=4)

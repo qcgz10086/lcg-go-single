@@ -1,0 +1,7 @@
+=== RUN   TestTelegramConfirmCannotCommitActivation
+确认成功；开机启动: true（升级保留原策略）。
+    main_test.go:977: recovery record erased /tmp/TestTelegramConfirmCannotCommitActivation1819309995/001/rollback.json stat /tmp/TestTelegramConfirmCannotCommitActivation1819309995/001/rollback.json: no such file or directory
+--- FAIL: TestTelegramConfirmCannotCommitActivation (0.00s)
+FAIL
+exit status 1
+FAIL	example.org/lcg-go-single	0.007s

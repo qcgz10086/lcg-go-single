@@ -1,0 +1,19 @@
+{
+  "go": "go version go1.27.2 linux/amd64",
+  "sing_box": "sing-box version 1.12.12",
+  "host": "Linux-6.18.44-x86_64-with-glibc2.39",
+  "tun_present": false,
+  "nft_present": false,
+  "vm_acceptance_executed": false,
+  "arm64_hardware_executed": false,
+  "race_top_level_pass": 60,
+  "race_top_level_skip": 1,
+  "race_package_seconds": 2.545,
+  "skip_reason": "SO_MARK operation not permitted in this environment",
+  "installer_command": "python3 -m unittest -v tests/test_install.py",
+  "installer_methods": 7,
+  "installer_simulated_combinations": 19,
+  "installer_seconds": 9.046,
+  "systemd_unit_syntax_verified": 3,
+  "remote_ci_executed": false
+}

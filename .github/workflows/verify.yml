@@ -1,0 +1,63 @@
+name: LCG verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      vm_acceptance:
+        description: Run destructive acceptance on provisioned disposable Debian and Alpine VMs
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  core-and-unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.23.x'
+      - name: Obtain pinned real core
+        shell: bash
+        run: |
+          curl -fL --retry 3 https://github.com/SagerNet/sing-box/releases/download/v1.12.12/sing-box-1.12.12-linux-amd64.tar.gz -o /tmp/sing-box.tar.gz
+          printf '%s  %s\n' 7c103cb2f9a7dc54cb82962043596718ed27989a478d6405f0939a9b775f889f /tmp/sing-box.tar.gz | sha256sum -c -
+          tar --no-same-owner -xzf /tmp/sing-box.tar.gz -C /tmp
+      - name: Require real core; preserve skip evidence
+        run: |
+          mkdir -p verification/ci
+          set -o pipefail
+          # Management CLI tests retain the production root requirement.
+          sudo env PATH="$PATH" LCG_REQUIRE_CORE=1 LCG_TEST_SING_BOX=/tmp/sing-box-1.12.12-linux-amd64/sing-box go test -race -v ./... -count=1 | tee verification/ci/go-test.log
+          go vet ./...
+          sh -n install.sh
+          sh -n tests/vm_acceptance.sh
+          python3 tests/test_install.py -v 2>&1 | tee verification/ci/installer.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: core-unit-evidence
+          path: verification/ci
+  disposable-vm:
+    if: github.event_name == 'workflow_dispatch' && inputs.vm_acceptance
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [debian, alpine]
+    # Operators must provision actual VMs with these labels; never attach production hosts.
+    runs-on: [self-hosted, lcg-disposable-vm, '${{ matrix.os }}']
+    steps:
+      - uses: actions/checkout@v4
+      - name: Strict capabilities and service retries
+        shell: sh
+        run: |
+          test -n "$LCG_TEST_SING_BOX"
+          mkdir -p verification/ci-vm
+          sudo -E env LCG_REQUIRE_INTEGRATION=1 LCG_TEST_SING_BOX="$LCG_TEST_SING_BOX" go test -race -v ./... -count=1 > verification/ci-vm/go-test.log 2>&1
+          sudo env LCG_VM_TEST_ACK=disposable-vm LCG_VM_EVIDENCE="$PWD/verification/ci-vm" sh tests/vm_acceptance.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vm-${{ matrix.os }}-evidence
+          path: verification/ci-vm

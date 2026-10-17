@@ -1,0 +1,10 @@
+Observed process identity: uid=0 euid=0 gid=0
+uid_map:
+0          0          1
+Command: setpriv --reuid=65534 --regid=65534 --clear-groups id
+exit=127
+setpriv: setresuid failed: Invalid argument
+
+Actual non-root execution: unavailable; setresuid fails with EINVAL because only UID 0 is mapped.
+Portability check: fake id -u=0 is used by every normal installer scenario; fake id -u=1235 rejects doctor/watchdog/package rollback assertions before their checkpoint.
+No attempt was made to alter namespace mappings or host configuration.

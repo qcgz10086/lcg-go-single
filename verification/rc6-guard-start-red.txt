@@ -1,0 +1,16 @@
+--- FAIL: TestStartupRejectsRecoveryAndReadyTransactions (0.02s)
+    --- FAIL: TestStartupRejectsRecoveryAndReadyTransactions/recovery (0.00s)
+        rc6_lifecycle_test.go:150: guard-up did not apply pending-recovery gate before device/network work 缺少 /dev/net/tun 字符设备
+    --- FAIL: TestStartupRejectsRecoveryAndReadyTransactions/ready-enable (0.00s)
+        rc6_lifecycle_test.go:150: guard-up did not apply pending-recovery gate before device/network work 缺少 /dev/net/tun 字符设备
+    --- FAIL: TestStartupRejectsRecoveryAndReadyTransactions/ready-upgrade (0.00s)
+        rc6_lifecycle_test.go:150: guard-up did not apply pending-recovery gate before device/network work 缺少 /dev/net/tun 字符设备
+    --- FAIL: TestStartupRejectsRecoveryAndReadyTransactions/orphan-alarm (0.00s)
+        rc6_lifecycle_test.go:150: guard-up did not apply pending-recovery gate before device/network work 缺少 /dev/net/tun 字符设备
+    --- FAIL: TestStartupRejectsRecoveryAndReadyTransactions/unarmed-tx (0.00s)
+        rc6_lifecycle_test.go:150: guard-up did not apply pending-recovery gate before device/network work 缺少 /dev/net/tun 字符设备
+    --- FAIL: TestStartupRejectsRecoveryAndReadyTransactions/expired-initial (0.00s)
+        rc6_lifecycle_test.go:150: guard-up did not apply pending-recovery gate before device/network work 缺少 /dev/net/tun 字符设备
+FAIL
+FAIL	example.org/lcg-go-single	0.028s
+FAIL

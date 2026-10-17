@@ -1,0 +1,8 @@
+Command: sh -n install.sh
+exit=0
+
+Command: sh -n tests/vm_acceptance.sh
+exit=0
+
+Command: python3 -m py_compile tests/test_install.py
+exit=0

@@ -1,0 +1,6 @@
+Expected gating failure in this container; this proves required checks do not skip.
+--- FAIL: TestRealSingBoxConfig (0.00s)
+    main_test.go:479: LCG_TEST_SING_BOX is mandatory in integration CI
+FAIL
+FAIL	example.org/lcg-go-single	0.003s
+FAIL

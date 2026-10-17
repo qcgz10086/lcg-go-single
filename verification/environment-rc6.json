@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-15",
+  "go": "go version go1.27.2 linux/amd64",
+  "sing_box": "sing-box version 1.12.12",
+  "host": "Linux-6.18.44-x86_64-with-glibc2.39",
+  "actual_uid": 0,
+  "uid_map": "0          0          1",
+  "actual_nonroot_execution_available": false,
+  "tun_present": false,
+  "nft_present": false,
+  "vm_acceptance_executed": false,
+  "arm64_hardware_executed": false,
+  "race_top_level_pass": 85,
+  "race_top_level_skip": 1,
+  "race_package_seconds": 10.789,
+  "skip_reason": "SO_MARK operation not permitted in this environment",
+  "installer_command": "python3 -m unittest -v tests/test_install.py",
+  "installer_methods": 13,
+  "installer_executions": 36,
+  "installer_fake_root_executions": 33,
+  "installer_preflight_negative_executions": 3,
+  "installer_stubbed_confirm_additional_calls": 4,
+  "installer_seconds": 36.046,
+  "systemd_unit_syntax_verified": 3,
+  "remote_ci_executed": false,
+  "build_commands": [
+    "CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -trimpath -ldflags='-s -w' -o dist/lcg-linux-amd64 main.go",
+    "CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -trimpath -ldflags='-s -w' -o dist/lcg-linux-arm64 main.go"
+  ]
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "command": [
+      "/workspace/scratch/094dfaadbad0/tooling/go/bin/go",
+      "vet",
+      "./..."
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "sh",
+      "-n",
+      "install.sh"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "sh",
+      "-n",
+      "tests/vm_acceptance.sh"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "python3",
+      "-m",
+      "py_compile",
+      "tests/test_install.py"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "/workspace/scratch/094dfaadbad0/tooling/go/bin/gofmt",
+      "-l",
+      "main.go",
+      "main_test.go",
+      "network_safety_test.go",
+      "rc6_lifecycle_test.go",
+      "rc6_misc_test.go",
+      "rc6_network_test.go"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "file",
+      "dist/lcg-linux-amd64",
+      "dist/lcg-linux-arm64"
+    ],
+    "exit_code": 0,
+    "output": "dist/lcg-linux-amd64: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, Go BuildID=Nf60LkB3k3qoePhvlBft/FRGrbiDFPlYP3cZciDUN/nlo1zJm6qdklUfMRZNj2/nyYybxUfV6VAkg17NG4e, BuildID[sha1]=0cd4ebee26efec4de400ac96588234e696612dcb, stripped\ndist/lcg-linux-arm64: ELF 64-bit LSB executable, ARM aarch64, version 1 (SYSV), statically linked, Go BuildID=isDQTcH9tM0LPbjndrjZ/gFSm0yBE8nd_6d728_9T/WS0Z-pc0n_CpE1LCtumS/nxTp_QmBNHydOH1BD27u, BuildID[sha1]=df770d83e88775dadaa47ba4a6850375acc17205, stripped\n"
+  },
+  {
+    "command": [
+      "dist/lcg-linux-amd64",
+      "version"
+    ],
+    "exit_code": 0,
+    "output": "LCG Go Single v1.1.0-rc6\n"
+  },
+  {
+    "command": [
+      "bash",
+      "-n"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "bash",
+      "-n"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "bash",
+      "-n"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": "PyYAML parse workflow and bash -n all run steps",
+    "files": [
+      ".github/workflows/verify.yml"
+    ],
+    "exit_code": 0
+  }
+]

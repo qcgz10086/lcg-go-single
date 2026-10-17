@@ -1,0 +1,123 @@
+[
+  {
+    "command": [
+      "/workspace/scratch/094dfaadbad0/tooling/go/bin/go",
+      "vet",
+      "./..."
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "sh",
+      "-n",
+      "install.sh"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "sh",
+      "-n",
+      "tests/vm_acceptance.sh"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "python3",
+      "-m",
+      "py_compile",
+      "tests/test_install.py"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "/workspace/scratch/094dfaadbad0/tooling/go/bin/gofmt",
+      "-l",
+      "main.go",
+      "main_test.go",
+      "network_safety_test.go",
+      "rc6_lifecycle_test.go",
+      "rc6_misc_test.go",
+      "rc6_network_test.go",
+      "rc7_review_test.go"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "file",
+      "dist/lcg-linux-amd64",
+      "dist/lcg-linux-arm64"
+    ],
+    "exit_code": 0,
+    "output": "dist/lcg-linux-amd64: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, Go BuildID=YS-HwUzP5ktzWKKHQ6Cq/zVrT205yEWIQTvNZdK9F/1NUmSEE6Gt76Yc_0r0j8/hV4prfcbiBLoCviTG_Lx, BuildID[sha1]=c9fd24d11fedeb2b5be418d5a26c2eb0d355af78, stripped\ndist/lcg-linux-arm64: ELF 64-bit LSB executable, ARM aarch64, version 1 (SYSV), statically linked, Go BuildID=qAz_Clpj6z7nd661Ox7v/-1mUDQbXn4xRUZuZDiqR/bwdehG9XPWCWjOkGKQF3/0EN8xVwHr-cxa5m6fqN2, BuildID[sha1]=3884ab5509c8aff8c7b7fad2fbc02dab991fd21c, stripped\n"
+  },
+  {
+    "command": [
+      "dist/lcg-linux-amd64",
+      "version"
+    ],
+    "exit_code": 0,
+    "output": "LCG Go Single v1.1.0-rc7\n"
+  },
+  {
+    "command": [
+      "bash",
+      "-n"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "bash",
+      "-n"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "bash",
+      "-n"
+    ],
+    "exit_code": 0,
+    "output": ""
+  },
+  {
+    "command": "PyYAML workflow parsing and bash -n all run steps",
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/094dfaadbad0/tooling/systemd-verify.py"
+    ],
+    "exit_code": 0,
+    "output": "\nsystemd-analyze exit: 0\n"
+  },
+  {
+    "command": [
+      "/workspace/scratch/094dfaadbad0/tooling/go/bin/go",
+      "version"
+    ],
+    "exit_code": 0,
+    "output": "go version go1.27.2 linux/amd64\n"
+  },
+  {
+    "command": [
+      "/workspace/scratch/094dfaadbad0/tooling/sing-box-1.12.12-linux-amd64/sing-box",
+      "version"
+    ],
+    "exit_code": 0,
+    "output": "sing-box version 1.12.12\n\nEnvironment: go1.25.3 linux/amd64\nTags: with_gvisor,with_quic,with_dhcp,with_wireguard,with_utls,with_acme,with_clash_api,with_tailscale\nRevision: 54ed58499d7063136ed52dabf87d179d252425d0\nCGO: disabled\n"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "release": "v1.1.0-rc2",
+  "date": "2026-10-10",
+  "go": "go version go1.27.2 linux/amd64",
+  "core": "sing-box version 1.12.12\n\nEnvironment: go1.25.3 linux/amd64\nTags: with_gvisor,with_quic,with_dhcp,with_wireguard,with_utls,with_acme,with_clash_api,with_tailscale\nRevision: 54ed58499d7063136ed52dabf87d179d252425d0\nCGO: disabled",
+  "source_sha256": "d947a2f8f617f4e7299aee0c7f28358b6612e8fa863fbe69675b78c566fd8571",
+  "host": "Linux-6.18.44-x86_64-with-glibc2.39",
+  "tests": {
+    "top_level": 44,
+    "pass": 43,
+    "skip": 1,
+    "fail": 0,
+    "skipped": [
+      "TestMarkedControlResolverAvoidsSystemStub"
+    ]
+  },
+  "performed": [
+    "unit fault injection",
+    "race",
+    "vet",
+    "real sing-box check only",
+    "installer command simulation",
+    "shell syntax",
+    "systemd unit syntax",
+    "cross compile static amd64 and arm64"
+  ],
+  "not_performed": [
+    "actual VM services",
+    "TUN/nft/routes network mutation",
+    "remote SSH handshake",
+    "full SO_MARK control transport",
+    "180 seconds on real VM",
+    "arm64 hardware",
+    "CI remote execution"
+  ]
+}

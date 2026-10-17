@@ -1,0 +1,18 @@
+test_active_proxy_is_stopped_and_recovered_before_packages (tests.test_install.InstallerTests.test_active_proxy_is_stopped_and_recovered_before_packages) ... ok
+test_active_upgrade_confirmation_preserves_startup_policy (tests.test_install.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) ... ok
+test_dependency_failure_rolls_back_active_upgrade (tests.test_install.InstallerTests.test_dependency_failure_rolls_back_active_upgrade) ... ok
+test_failed_active_upgrade_restores_running_service (tests.test_install.InstallerTests.test_failed_active_upgrade_restores_running_service) ... ok
+test_failed_new_watchdog_start_restores_both_platforms (tests.test_install.InstallerTests.test_failed_new_watchdog_start_restores_both_platforms) ... ok
+test_failed_new_watchdog_start_restores_migrated_timer (tests.test_install.InstallerTests.test_failed_new_watchdog_start_restores_migrated_timer) ... ok
+test_failed_upgrade_restores_old_files_and_watchdog (tests.test_install.InstallerTests.test_failed_upgrade_restores_old_files_and_watchdog) ... ok
+test_first_install_can_bootstrap_missing_backend (tests.test_install.InstallerTests.test_first_install_can_bootstrap_missing_backend) ... ok
+test_first_install_dependency_failure_rolls_back_without_services (tests.test_install.InstallerTests.test_first_install_dependency_failure_rolls_back_without_services) ... ok
+test_first_install_stays_disabled (tests.test_install.InstallerTests.test_first_install_stays_disabled) ... ok
+test_preflight_root_failure_cannot_pass_as_rollback (tests.test_install.InstallerTests.test_preflight_root_failure_cannot_pass_as_rollback) ... ok
+test_rc1_timer_migration_and_failed_upgrade_restore (tests.test_install.InstallerTests.test_rc1_timer_migration_and_failed_upgrade_restore) ... ok
+test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 27.209s
+
+OK

@@ -1,0 +1,4 @@
+# example.org/lcg-go-single [example.org/lcg-go-single.test]
+./rc6_misc_test.go:72:12: undefined: detectAlpineAt
+FAIL	example.org/lcg-go-single [build failed]
+FAIL

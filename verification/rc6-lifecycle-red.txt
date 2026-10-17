@@ -1,0 +1,45 @@
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+--- FAIL: TestPendingActivationNeverEnablesBootBeforeConfirmation (0.02s)
+    --- FAIL: TestPendingActivationNeverEnablesBootBeforeConfirmation/enable/true (0.01s)
+        rc6_lifecycle_test.go:43: unconfirmed activation already enabled startup
+    --- FAIL: TestPendingActivationNeverEnablesBootBeforeConfirmation/upgrade/true (0.00s)
+        rc6_lifecycle_test.go:43: unconfirmed activation already enabled startup
+    --- FAIL: TestPendingActivationNeverEnablesBootBeforeConfirmation/upgrade/false (0.01s)
+        rc6_lifecycle_test.go:43: unconfirmed activation already enabled startup
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+--- FAIL: TestAutostartRequiresPersistentManagementClient (0.01s)
+    --- FAIL: TestAutostartRequiresPersistentManagementClient/enable (0.01s)
+        rc6_lifecycle_test.go:68: autostart accepted without persistent management target
+    --- FAIL: TestAutostartRequiresPersistentManagementClient/upgrade (0.01s)
+        rc6_lifecycle_test.go:68: autostart accepted without persistent management target
+警告：lcg confirm 无法验证本次命令是否来自独立的新SSH连接。
+原SSH仍可用不代表能重新登录；请先另开 SSH 登录验证，再确认。确认将取消180秒回滚；请保留带外救援控制台。
+确认成功；开机启动: true（升级保留原策略）。
+--- FAIL: TestConfirmationCannotPublishBootWithoutPersistentClient (0.01s)
+    rc6_lifecycle_test.go:97: confirmation enabled startup without fixed management client
+--- FAIL: TestStartupRejectsRecoveryAndReadyTransactions (0.03s)
+    --- FAIL: TestStartupRejectsRecoveryAndReadyTransactions/recovery (0.00s)
+        rc6_lifecycle_test.go:142: startup gate recovery allow=false error=<nil>
+    --- FAIL: TestStartupRejectsRecoveryAndReadyTransactions/ready-enable (0.00s)
+        rc6_lifecycle_test.go:142: startup gate ready-enable allow=false error=<nil>
+    --- FAIL: TestStartupRejectsRecoveryAndReadyTransactions/ready-upgrade (0.00s)
+        rc6_lifecycle_test.go:142: startup gate ready-upgrade allow=false error=<nil>
+    --- FAIL: TestStartupRejectsRecoveryAndReadyTransactions/orphan-alarm (0.01s)
+        rc6_lifecycle_test.go:142: startup gate orphan-alarm allow=false error=<nil>
+    --- FAIL: TestStartupRejectsRecoveryAndReadyTransactions/unarmed-tx (0.00s)
+        rc6_lifecycle_test.go:142: startup gate unarmed-tx allow=false error=<nil>
+    --- FAIL: TestStartupRejectsRecoveryAndReadyTransactions/expired-initial (0.00s)
+        rc6_lifecycle_test.go:142: startup gate expired-initial allow=false error=<nil>
+--- FAIL: TestCleanInactiveDisableDoesNotCreateRecoveryOnProbeOutage (0.00s)
+    rc6_lifecycle_test.go:170: clean inactive system became locked in recovery 原生网络恢复未通过，保留恢复记录供watchdog重试；控制台检查 /tmp/TestCleanInactiveDisableDoesNotCreateRecoveryOnProbeOutage3125527104/001/recovery-check.json: external IP service unavailable
+--- FAIL: TestSuccessfulRecoveryConsumesSnapshotAfterInactiveCommit (0.01s)
+    --- FAIL: TestSuccessfulRecoveryConsumesSnapshotAfterInactiveCommit/false (0.00s)
+        rc6_lifecycle_test.go:204: completed recovery retained consumed metadata /tmp/TestSuccessfulRecoveryConsumesSnapshotAfterInactiveCommitfalse1976771091/001/network-before.json <nil>
+    --- FAIL: TestSuccessfulRecoveryConsumesSnapshotAfterInactiveCommit/true (0.00s)
+        rc6_lifecycle_test.go:204: completed recovery retained consumed metadata /tmp/TestSuccessfulRecoveryConsumesSnapshotAfterInactiveCommittrue3952962725/001/network-before.json <nil>
+FAIL
+FAIL	example.org/lcg-go-single	0.074s
+FAIL

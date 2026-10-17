@@ -1,0 +1,68 @@
+=== RUN   TestConfirmRejectsInterruptedSwitch
+=== RUN   TestConfirmRejectsInterruptedSwitch/api
+=== RUN   TestConfirmRejectsInterruptedSwitch/config
+=== RUN   TestConfirmRejectsInterruptedSwitch/state
+--- PASS: TestConfirmRejectsInterruptedSwitch (0.01s)
+    --- PASS: TestConfirmRejectsInterruptedSwitch/api (0.00s)
+    --- PASS: TestConfirmRejectsInterruptedSwitch/config (0.00s)
+    --- PASS: TestConfirmRejectsInterruptedSwitch/state (0.00s)
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/#00
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/switch
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/offline
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/unknown
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/enable
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/upgrade
+--- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions (0.01s)
+    --- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions/#00 (0.00s)
+    --- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions/switch (0.00s)
+    --- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions/offline (0.00s)
+    --- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions/unknown (0.00s)
+    --- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions/enable (0.00s)
+    --- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions/upgrade (0.00s)
+=== RUN   TestPendingConfirmRevalidatesRuntime
+=== RUN   TestPendingConfirmRevalidatesRuntime/selector
+=== RUN   TestPendingConfirmRevalidatesRuntime/config
+=== RUN   TestPendingConfirmRevalidatesRuntime/inactive
+=== RUN   TestPendingConfirmRevalidatesRuntime/host
+=== RUN   TestPendingConfirmRevalidatesRuntime/routes
+=== RUN   TestPendingConfirmRevalidatesRuntime/missing-ip
+--- PASS: TestPendingConfirmRevalidatesRuntime (0.01s)
+    --- PASS: TestPendingConfirmRevalidatesRuntime/selector (0.00s)
+    --- PASS: TestPendingConfirmRevalidatesRuntime/config (0.00s)
+    --- PASS: TestPendingConfirmRevalidatesRuntime/inactive (0.00s)
+    --- PASS: TestPendingConfirmRevalidatesRuntime/host (0.00s)
+    --- PASS: TestPendingConfirmRevalidatesRuntime/routes (0.00s)
+    --- PASS: TestPendingConfirmRevalidatesRuntime/missing-ip (0.00s)
+=== RUN   TestAlreadyConfirmedRevalidatesRuntime
+=== RUN   TestAlreadyConfirmedRevalidatesRuntime/host
+=== RUN   TestAlreadyConfirmedRevalidatesRuntime/routes
+=== RUN   TestAlreadyConfirmedRevalidatesRuntime/missing-ip
+--- PASS: TestAlreadyConfirmedRevalidatesRuntime (0.01s)
+    --- PASS: TestAlreadyConfirmedRevalidatesRuntime/host (0.00s)
+    --- PASS: TestAlreadyConfirmedRevalidatesRuntime/routes (0.00s)
+    --- PASS: TestAlreadyConfirmedRevalidatesRuntime/missing-ip (0.00s)
+=== RUN   TestUpgradeConfirmPreservesBootPolicy
+=== RUN   TestUpgradeConfirmPreservesBootPolicy/alpine=false/enabled=false
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+确认成功；开机启动: false（升级保留原策略）。
+已确认，节点、配置、出口、管理回程及开机启动策略一致。无需重复确认。
+=== RUN   TestUpgradeConfirmPreservesBootPolicy/alpine=false/enabled=true
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+确认成功；开机启动: true（升级保留原策略）。
+已确认，节点、配置、出口、管理回程及开机启动策略一致。无需重复确认。
+=== RUN   TestUpgradeConfirmPreservesBootPolicy/alpine=true/enabled=false
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+确认成功；开机启动: false（升级保留原策略）。
+已确认，节点、配置、出口、管理回程及开机启动策略一致。无需重复确认。
+=== RUN   TestUpgradeConfirmPreservesBootPolicy/alpine=true/enabled=true
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+确认成功；开机启动: true（升级保留原策略）。
+已确认，节点、配置、出口、管理回程及开机启动策略一致。无需重复确认。
+--- PASS: TestUpgradeConfirmPreservesBootPolicy (0.01s)
+    --- PASS: TestUpgradeConfirmPreservesBootPolicy/alpine=false/enabled=false (0.00s)
+    --- PASS: TestUpgradeConfirmPreservesBootPolicy/alpine=false/enabled=true (0.00s)
+    --- PASS: TestUpgradeConfirmPreservesBootPolicy/alpine=true/enabled=false (0.00s)
+    --- PASS: TestUpgradeConfirmPreservesBootPolicy/alpine=true/enabled=true (0.00s)
+PASS
+ok  	example.org/lcg-go-single	0.053s

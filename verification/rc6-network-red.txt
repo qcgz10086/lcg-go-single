@@ -1,0 +1,48 @@
+--- FAIL: TestCaptureNormalizesDualStackSSHTuples (0.00s)
+    --- FAIL: TestCaptureNormalizesDualStackSSHTuples/mapped (0.00s)
+        rc6_network_test.go:30: wrong route tuple: -6 -j route get ::ffff:198.51.100.7 from ::ffff:192.0.2.1 ipproto tcp sport 2222 dport 54321; want -4 -j route get 198.51.100.7 from 192.0.2.1 ipproto tcp sport 2222 dport 54321
+        rc6_network_test.go:41: snapshot did not retain normalized/scoped tuple [{::ffff:198.51.100.7 ::ffff:192.0.2.1 2222 54321 {eth0 192.0.2.254  }}]
+    --- FAIL: TestCaptureNormalizesDualStackSSHTuples/mapped-state-column (0.00s)
+        rc6_network_test.go:38: valid SSH tuple rejected 未检测到管理IP；请先 lcg protect SSH_PORT CLIENT_IP
+    --- FAIL: TestCaptureNormalizesDualStackSSHTuples/scoped-ipv6 (0.00s)
+        rc6_network_test.go:38: valid SSH tuple rejected 未检测到管理IP；请先 lcg protect SSH_PORT CLIENT_IP
+--- FAIL: TestSSHEnvironmentNormalizesMappedAndScopedAddresses (0.00s)
+    --- FAIL: TestSSHEnvironmentNormalizesMappedAndScopedAddresses/::ffff:198.51.100.7 (0.00s)
+        rc6_network_test.go:53: environment tuple not normalized ::ffff:198.51.100.7 2222
+    --- FAIL: TestSSHEnvironmentNormalizesMappedAndScopedAddresses/2001:db8::7%eth0 (0.00s)
+        rc6_network_test.go:53: environment tuple not normalized 2001:db8::7%eth0 2222
+--- FAIL: TestIPv6ManagementStaysOutsideIPv4TUNExcludes (0.00s)
+    rc6_network_test.go:77: IPv6 prefix inserted into IPv4 TUN exclusions 2001:db8::7/128
+--- FAIL: TestManagementPrefixesMustBeSpecificHosts (0.00s)
+    --- FAIL: TestManagementPrefixesMustBeSpecificHosts/192.0.2.0/24 (0.00s)
+        rc6_network_test.go:102: invalid management prefix accepted 192.0.2.0/24
+    --- FAIL: TestManagementPrefixesMustBeSpecificHosts/2001:db8::/64 (0.00s)
+        rc6_network_test.go:102: invalid management prefix accepted 2001:db8::/64
+    --- FAIL: TestManagementPrefixesMustBeSpecificHosts/0.0.0.0/32 (0.00s)
+        rc6_network_test.go:102: invalid management prefix accepted 0.0.0.0/32
+    --- FAIL: TestManagementPrefixesMustBeSpecificHosts/::/128 (0.00s)
+        rc6_network_test.go:102: invalid management prefix accepted ::/128
+--- FAIL: TestOwnedProtectionRulesAcceptNumericMainOnly (0.00s)
+    rc6_network_test.go:123: wrong ownership for "50: from all fwmark 0x4c430001 lookup 254": false
+--- FAIL: TestNodesRejectLocalReservedAndControlAddresses (0.00s)
+    --- FAIL: TestNodesRejectLocalReservedAndControlAddresses/0.0.0.0 (0.00s)
+        rc6_network_test.go:135: unsafe node address accepted 0.0.0.0
+    --- FAIL: TestNodesRejectLocalReservedAndControlAddresses/127.0.0.1 (0.00s)
+        rc6_network_test.go:135: unsafe node address accepted 127.0.0.1
+    --- FAIL: TestNodesRejectLocalReservedAndControlAddresses/224.0.0.1 (0.00s)
+        rc6_network_test.go:135: unsafe node address accepted 224.0.0.1
+    --- FAIL: TestNodesRejectLocalReservedAndControlAddresses/255.255.255.255 (0.00s)
+        rc6_network_test.go:135: unsafe node address accepted 255.255.255.255
+    --- FAIL: TestNodesRejectLocalReservedAndControlAddresses/1.1.1.1 (0.00s)
+        rc6_network_test.go:135: unsafe node address accepted 1.1.1.1
+    --- FAIL: TestNodesRejectLocalReservedAndControlAddresses/172.19.77.0 (0.00s)
+        rc6_network_test.go:135: unsafe node address accepted 172.19.77.0
+    --- FAIL: TestNodesRejectLocalReservedAndControlAddresses/172.19.77.1 (0.00s)
+        rc6_network_test.go:135: unsafe node address accepted 172.19.77.1
+    --- FAIL: TestNodesRejectLocalReservedAndControlAddresses/172.19.77.2 (0.00s)
+        rc6_network_test.go:135: unsafe node address accepted 172.19.77.2
+    --- FAIL: TestNodesRejectLocalReservedAndControlAddresses/172.19.77.3 (0.00s)
+        rc6_network_test.go:135: unsafe node address accepted 172.19.77.3
+FAIL
+FAIL	example.org/lcg-go-single	0.050s
+FAIL

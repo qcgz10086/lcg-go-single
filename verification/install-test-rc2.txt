@@ -1,0 +1,11 @@
+test_failed_active_upgrade_restores_running_service (__main__.InstallerTests.test_failed_active_upgrade_restores_running_service) ... ok
+test_failed_new_watchdog_start_restores_migrated_timer (__main__.InstallerTests.test_failed_new_watchdog_start_restores_migrated_timer) ... ok
+test_failed_upgrade_restores_old_files_and_watchdog (__main__.InstallerTests.test_failed_upgrade_restores_old_files_and_watchdog) ... ok
+test_first_install_stays_disabled (__main__.InstallerTests.test_first_install_stays_disabled) ... ok
+test_rc1_timer_migration_and_failed_upgrade_restore (__main__.InstallerTests.test_rc1_timer_migration_and_failed_upgrade_restore) ... ok
+test_upgrade_preserves_enabled_and_active_flags (__main__.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 7.723s
+
+OK

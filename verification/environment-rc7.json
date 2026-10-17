@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-15",
+  "go": "go version go1.27.2 linux/amd64",
+  "sing_box": "sing-box version 1.12.12",
+  "host": "Linux-6.18.44-x86_64-with-glibc2.39",
+  "actual_uid": 0,
+  "uid_map": "0          0          1",
+  "tun_present": false,
+  "nft_present": false,
+  "race_top_level": {
+    "pass": 91,
+    "fail": 0,
+    "skip": 1
+  },
+  "race_package_seconds": 8.639,
+  "installer_methods": 13,
+  "installer_total_executions": 36,
+  "installer_fake_root_executions": 33,
+  "installer_preflight_negative_executions": 3,
+  "installer_extra_stub_confirm_calls": 4,
+  "installer_seconds": 27.209,
+  "actual_nonroot_process_test_executed": false,
+  "systemd_unit_static_checks": 3,
+  "remote_ci_executed": false,
+  "vm_acceptance_executed": false,
+  "real_vrf_executed": false,
+  "arm64_hardware_executed": false,
+  "binaries": {
+    "lcg-linux-arm64": "97c3027f92f8e3afa0542a4c78c237806e0fe5a1f5d253e6705c7dbb169f33ca",
+    "lcg-linux-amd64": "6ab0117552361b41406d967355d2d218bc60863125db2fbaec3fbc7a6e1dd0e3"
+  }
+}

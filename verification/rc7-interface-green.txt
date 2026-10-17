@@ -1,0 +1,26 @@
+=== RUN   TestCaptureNormalizesDualStackSSHTuples
+=== RUN   TestCaptureNormalizesDualStackSSHTuples/mapped
+=== RUN   TestCaptureNormalizesDualStackSSHTuples/mapped-state-column
+=== RUN   TestCaptureNormalizesDualStackSSHTuples/ipv6
+=== RUN   TestCaptureNormalizesDualStackSSHTuples/scoped-ipv6
+--- PASS: TestCaptureNormalizesDualStackSSHTuples (0.00s)
+    --- PASS: TestCaptureNormalizesDualStackSSHTuples/mapped (0.00s)
+    --- PASS: TestCaptureNormalizesDualStackSSHTuples/mapped-state-column (0.00s)
+    --- PASS: TestCaptureNormalizesDualStackSSHTuples/ipv6 (0.00s)
+    --- PASS: TestCaptureNormalizesDualStackSSHTuples/scoped-ipv6 (0.00s)
+=== RUN   TestIPv6ManagementStaysOutsideIPv4TUNExcludes
+--- PASS: TestIPv6ManagementStaysOutsideIPv4TUNExcludes (0.00s)
+=== RUN   TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck
+=== RUN   TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/local-interface
+=== RUN   TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/both-interface
+=== RUN   TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/peer-interface
+=== RUN   TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/mapped-interface
+--- PASS: TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck (0.01s)
+    --- PASS: TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/local-interface (0.00s)
+    --- PASS: TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/both-interface (0.00s)
+    --- PASS: TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/peer-interface (0.00s)
+    --- PASS: TestCapturePreservesIPv4BoundInterfaceForMarkedRecheck/mapped-interface (0.00s)
+=== RUN   TestBoundInterfaceRejectsMalformedOrConflictingScopes
+--- PASS: TestBoundInterfaceRejectsMalformedOrConflictingScopes (0.00s)
+PASS
+ok  	example.org/lcg-go-single	0.015s

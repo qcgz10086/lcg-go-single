@@ -1,0 +1,16 @@
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+--- FAIL: TestBootReconciliationRefusesUncertainNetwork (0.02s)
+    --- FAIL: TestBootReconciliationRefusesUncertainNetwork/mark-v4 (0.00s)
+        main_test.go:1716: uncertain boot was declared inactive <nil>
+    --- FAIL: TestBootReconciliationRefusesUncertainNetwork/mark-v6 (0.00s)
+        main_test.go:1716: uncertain boot was declared inactive <nil>
+    --- FAIL: TestBootReconciliationRefusesUncertainNetwork/ssh-v4 (0.00s)
+        main_test.go:1716: uncertain boot was declared inactive <nil>
+    --- FAIL: TestBootReconciliationRefusesUncertainNetwork/ssh-v6 (0.00s)
+        main_test.go:1716: uncertain boot was declared inactive <nil>
+FAIL
+FAIL	example.org/lcg-go-single	0.027s
+FAIL

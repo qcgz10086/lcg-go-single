@@ -1,0 +1,104 @@
+--- /workspace/scratch/094dfaadbad0/work/lcg-go-single-rc6-backup/main.go	2026-10-15 17:52:49.508096367 +0900
++++ /workspace/scratch/094dfaadbad0/work/lcg-go-single/main.go	2026-10-15 18:23:47.211606462 +0900
+@@ -292,8 +292,8 @@
+ 		if e != nil {
+ 			return fmt.Errorf("SSH 客户端 CIDR 无效: %s", ip)
+ 		}
+-		if p.Bits() != p.Addr().BitLen() || p.Addr().Unmap().IsUnspecified() {
+-			return fmt.Errorf("SSH 客户端必须是有效单机 IPv4 /32 或 IPv6 /128: %s", ip)
++		if p.Bits() != p.Addr().BitLen() || !p.Addr().Unmap().IsGlobalUnicast() {
++			return fmt.Errorf("SSH 固定管理IP必须是单播主机 IPv4 /32 或 IPv6 /128，不支持回环、链路本地、多播或未指定地址: %s", ip)
+ 		}
+ 	}
+ 	ids := map[string]bool{}
+@@ -838,23 +838,37 @@
+ 	return b.String()
+ }
+ func routeFor(p RouteProbe) (RoutePath, error) { return routeWithMark(p, 0) }
++func parseRouteAddress(raw string) (netip.Addr, string, error) {
++	// ss can append a bound device to either address family. Split it before
++	// parsing so IPv4 and mapped IPv4 keep the device through normalization.
++	host, zone, scoped := strings.Cut(raw, "%")
++	if scoped && (zone == "" || strings.ContainsAny(zone, "% \t\r\n")) {
++		return netip.Addr{}, "", errors.New("管理回程接口作用域无效")
++	}
++	a, e := netip.ParseAddr(host)
++	return a.Unmap(), zone, e
++}
+ func normalizeRouteProbe(p RouteProbe) (RouteProbe, error) {
+-	peer, e := netip.ParseAddr(p.Peer)
+-	if e != nil || peer.Unmap().IsUnspecified() {
++	peer, zone, e := parseRouteAddress(p.Peer)
++	if e != nil || peer.IsUnspecified() {
+ 		return p, errors.New("管理回程目标不是有效 IP 地址")
+ 	}
+-	peer = peer.Unmap()
+ 	p.Peer = peer.String()
++	if zone != "" {
++		p.Peer += "%" + zone
++	}
+ 	if p.Source != "" {
+-		source, e := netip.ParseAddr(p.Source)
+-		if e != nil || source.Unmap().IsUnspecified() || source.Unmap().Is4() != peer.Is4() {
++		source, sourceZone, e := parseRouteAddress(p.Source)
++		if e != nil || source.IsUnspecified() || source.Is4() != peer.Is4() {
+ 			return p, errors.New("管理回程源地址无效或地址族不一致")
+ 		}
+-		source = source.Unmap()
+-		if peer.Zone() != "" && source.Zone() != "" && peer.Zone() != source.Zone() {
++		if zone != "" && sourceZone != "" && zone != sourceZone {
+ 			return p, errors.New("管理回程源地址与目标的作用域接口不一致")
+ 		}
+ 		p.Source = source.String()
++		if sourceZone != "" {
++			p.Source += "%" + sourceZone
++		}
+ 	}
+ 	return p, nil
+ }
+@@ -863,21 +877,20 @@
+ 	if p, e = normalizeRouteProbe(p); e != nil {
+ 		return RoutePath{}, e
+ 	}
+-	peer, _ := netip.ParseAddr(p.Peer)
+-	zone := peer.Zone()
++	peer, zone, _ := parseRouteAddress(p.Peer)
+ 	fam := "-4"
+ 	if peer.Is6() {
+ 		fam = "-6"
+ 	}
+-	args := []string{fam, "-j", "route", "get", peer.WithZone("").String()}
++	args := []string{fam, "-j", "route", "get", peer.String()}
+ 	if mark != 0 {
+ 		args = append(args, "mark", fmt.Sprintf("0x%x", mark))
+ 	}
+ 	if p.Source != "" {
+-		source, _ := netip.ParseAddr(p.Source)
+-		args = append(args, "from", source.WithZone("").String())
++		source, sourceZone, _ := parseRouteAddress(p.Source)
++		args = append(args, "from", source.String())
+ 		if zone == "" {
+-			zone = source.Zone()
++			zone = sourceZone
+ 		}
+ 	}
+ 	if zone != "" {
+@@ -1788,6 +1801,9 @@
+ 			if restore != nil {
+ 				return errors.Join(cause, restore)
+ 			}
++			if e := removeIfExists(snapshotFile); e != nil {
++				return errors.Join(cause, e)
++			}
+ 			return errors.Join(cause, confirm(), removeIfExists(journalFile))
+ 		}
+ 		if e = boot("disable"); e != nil {
+@@ -2842,7 +2858,7 @@
+ 	}
+ 	cmd := os.Args[1]
+ 	if cmd == "version" {
+-		fmt.Println("LCG Go Single v1.1.0-rc6")
++		fmt.Println("LCG Go Single v1.1.0-rc7")
+ 		return nil
+ 	}
+ 	if e := root(); e != nil {

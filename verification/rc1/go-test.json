@@ -1,0 +1,138 @@
+{"Time":"2026-10-10T07:51:42.234276823+02:00","Action":"start","Package":"example.org/lcg-go-single"}
+{"Time":"2026-10-10T07:51:42.243963249+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestConfigHasControls"}
+{"Time":"2026-10-10T07:51:42.244025263+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestConfigHasControls","Output":"=== RUN   TestConfigHasControls\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.24542847+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestConfigHasControls","Output":"--- PASS: TestConfigHasControls (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.245433738+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestConfigHasControls","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.245451575+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestSecretsAndProtocols"}
+{"Time":"2026-10-10T07:51:42.245453548+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSecretsAndProtocols","Output":"=== RUN   TestSecretsAndProtocols\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.246388599+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSecretsAndProtocols","Output":"--- PASS: TestSecretsAndProtocols (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.246417363+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestSecretsAndProtocols","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.246525486+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestRejectHostnameAndDuplicate"}
+{"Time":"2026-10-10T07:51:42.246529452+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestRejectHostnameAndDuplicate","Output":"=== RUN   TestRejectHostnameAndDuplicate\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.246949115+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestRejectHostnameAndDuplicate","Output":"--- PASS: TestRejectHostnameAndDuplicate (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.246954733+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestRejectHostnameAndDuplicate","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.246958279+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestBadClientPrefix"}
+{"Time":"2026-10-10T07:51:42.246960122+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestBadClientPrefix","Output":"=== RUN   TestBadClientPrefix\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.247004428+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestBadClientPrefix","Output":"--- PASS: TestBadClientPrefix (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.247020933+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestBadClientPrefix","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.247033542+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestBadNode"}
+{"Time":"2026-10-10T07:51:42.247035265+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestBadNode","Output":"=== RUN   TestBadNode\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.247305763+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestBadNode","Output":"--- PASS: TestBadNode (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.247326625+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestBadNode","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.247338823+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestPrefParsing"}
+{"Time":"2026-10-10T07:51:42.247340746+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestPrefParsing","Output":"=== RUN   TestPrefParsing\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.247446175+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestPrefParsing","Output":"--- PASS: TestPrefParsing (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.247466175+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestPrefParsing","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.247473867+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestIPv4Validation"}
+{"Time":"2026-10-10T07:51:42.247476361+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestIPv4Validation","Output":"=== RUN   TestIPv4Validation\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.247537262+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestIPv4Validation","Output":"--- PASS: TestIPv4Validation (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.247551053+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestIPv4Validation","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.247578895+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestDNSUsesProxyHTTPSWithoutBootstrap"}
+{"Time":"2026-10-10T07:51:42.247580688+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestDNSUsesProxyHTTPSWithoutBootstrap","Output":"=== RUN   TestDNSUsesProxyHTTPSWithoutBootstrap\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.248789121+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestDNSUsesProxyHTTPSWithoutBootstrap","Output":"--- PASS: TestDNSUsesProxyHTTPSWithoutBootstrap (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.248805466+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestDNSUsesProxyHTTPSWithoutBootstrap","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.248822352+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestCleanupFailureRetainsRecoveryRecord"}
+{"Time":"2026-10-10T07:51:42.248824365+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestCleanupFailureRetainsRecoveryRecord","Output":"=== RUN   TestCleanupFailureRetainsRecoveryRecord\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.249906147+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestCleanupFailureRetainsRecoveryRecord","Output":"--- PASS: TestCleanupFailureRetainsRecoveryRecord (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.249920328+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestCleanupFailureRetainsRecoveryRecord","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.249936353+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestCleanupNeverDeletesDifferentPort"}
+{"Time":"2026-10-10T07:51:42.249938035+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestCleanupNeverDeletesDifferentPort","Output":"=== RUN   TestCleanupNeverDeletesDifferentPort\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.250561626+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestCleanupNeverDeletesDifferentPort","Output":"--- PASS: TestCleanupNeverDeletesDifferentPort (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.250582598+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestCleanupNeverDeletesDifferentPort","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.250593324+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState"}
+{"Time":"2026-10-10T07:51:42.250594946+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState","Output":"=== RUN   TestSwitchFailureRestoresRuntimeConfigState\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.250638172+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/candidate"}
+{"Time":"2026-10-10T07:51:42.250640024+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/candidate","Output":"=== RUN   TestSwitchFailureRestoresRuntimeConfigState/candidate\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.254015227+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/candidate","Output":"--- PASS: TestSwitchFailureRestoresRuntimeConfigState/candidate (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.254036759+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/candidate","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.254041417+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/api"}
+{"Time":"2026-10-10T07:51:42.25404395+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/api","Output":"=== RUN   TestSwitchFailureRestoresRuntimeConfigState/api\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.256371593+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/api","Output":"--- PASS: TestSwitchFailureRestoresRuntimeConfigState/api (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.256379775+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/api","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.256408248+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/host"}
+{"Time":"2026-10-10T07:51:42.256410662+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/host","Output":"=== RUN   TestSwitchFailureRestoresRuntimeConfigState/host\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.258623821+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/host","Output":"--- PASS: TestSwitchFailureRestoresRuntimeConfigState/host (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.258634006+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/host","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.258637972+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/state"}
+{"Time":"2026-10-10T07:51:42.258639685+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/state","Output":"=== RUN   TestSwitchFailureRestoresRuntimeConfigState/state\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.261053848+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/state","Output":"--- PASS: TestSwitchFailureRestoresRuntimeConfigState/state (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.261064384+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState/state","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.261090523+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState","Output":"--- PASS: TestSwitchFailureRestoresRuntimeConfigState (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.261104104+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestSwitchFailureRestoresRuntimeConfigState","Elapsed":0.01}
+{"Time":"2026-10-10T07:51:42.261113759+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestEnableStateWriteFailureStopsNetwork"}
+{"Time":"2026-10-10T07:51:42.261115501+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestEnableStateWriteFailureStopsNetwork","Output":"=== RUN   TestEnableStateWriteFailureStopsNetwork\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.263747654+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestEnableStateWriteFailureStopsNetwork","Output":"--- PASS: TestEnableStateWriteFailureStopsNetwork (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.263760082+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestEnableStateWriteFailureStopsNetwork","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.263764058+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestAlarmUsesMonotonicTimeAndBootID"}
+{"Time":"2026-10-10T07:51:42.263769467+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestAlarmUsesMonotonicTimeAndBootID","Output":"=== RUN   TestAlarmUsesMonotonicTimeAndBootID\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.263903038+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestAlarmUsesMonotonicTimeAndBootID","Output":"--- PASS: TestAlarmUsesMonotonicTimeAndBootID (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.263906033+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestAlarmUsesMonotonicTimeAndBootID","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.263918321+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestIPv6GuardKeepsNDWithoutBroadPrivateException"}
+{"Time":"2026-10-10T07:51:42.263920214+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestIPv6GuardKeepsNDWithoutBroadPrivateException","Output":"=== RUN   TestIPv6GuardKeepsNDWithoutBroadPrivateException\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.263979323+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestIPv6GuardKeepsNDWithoutBroadPrivateException","Output":"--- PASS: TestIPv6GuardKeepsNDWithoutBroadPrivateException (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.263982448+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestIPv6GuardKeepsNDWithoutBroadPrivateException","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.263996028+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestTelegramErrorsNeverExposeToken"}
+{"Time":"2026-10-10T07:51:42.263997601+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestTelegramErrorsNeverExposeToken","Output":"=== RUN   TestTelegramErrorsNeverExposeToken\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.264139575+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestTelegramErrorsNeverExposeToken","Output":"--- PASS: TestTelegramErrorsNeverExposeToken (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.264141999+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestTelegramErrorsNeverExposeToken","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.264157592+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestTelegramClaimIsPersistentAndBotScoped"}
+{"Time":"2026-10-10T07:51:42.264159024+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestTelegramClaimIsPersistentAndBotScoped","Output":"=== RUN   TestTelegramClaimIsPersistentAndBotScoped\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.26462671+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestTelegramClaimIsPersistentAndBotScoped","Output":"--- PASS: TestTelegramClaimIsPersistentAndBotScoped (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.264632829+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestTelegramClaimIsPersistentAndBotScoped","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.26464678+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestSwitchSuccessKeepsAllThreeSelections"}
+{"Time":"2026-10-10T07:51:42.264648453+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSwitchSuccessKeepsAllThreeSelections","Output":"=== RUN   TestSwitchSuccessKeepsAllThreeSelections\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.266874742+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSwitchSuccessKeepsAllThreeSelections","Output":"切换成功： hk 出口IP: 198.51.100.9\n"}
+{"Time":"2026-10-10T07:51:42.26710487+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestSwitchSuccessKeepsAllThreeSelections","Output":"--- PASS: TestSwitchSuccessKeepsAllThreeSelections (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.26711157+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestSwitchSuccessKeepsAllThreeSelections","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.267134785+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestWatchdogRetriesFailedCleanupAndRestoresFiles"}
+{"Time":"2026-10-10T07:51:42.267140143+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestWatchdogRetriesFailedCleanupAndRestoresFiles","Output":"=== RUN   TestWatchdogRetriesFailedCleanupAndRestoresFiles\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.270677681+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestWatchdogRetriesFailedCleanupAndRestoresFiles","Output":"--- PASS: TestWatchdogRetriesFailedCleanupAndRestoresFiles (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.270687245+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestWatchdogRetriesFailedCleanupAndRestoresFiles","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.270691542+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestNativeRouteDriftIsRejected"}
+{"Time":"2026-10-10T07:51:42.270693134+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestNativeRouteDriftIsRejected","Output":"=== RUN   TestNativeRouteDriftIsRejected\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.271288583+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestNativeRouteDriftIsRejected","Output":"--- PASS: TestNativeRouteDriftIsRejected (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.271294491+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestNativeRouteDriftIsRejected","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.271320781+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestConfirmedJournalDoesNotDisableProxy"}
+{"Time":"2026-10-10T07:51:42.271323445+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestConfirmedJournalDoesNotDisableProxy","Output":"=== RUN   TestConfirmedJournalDoesNotDisableProxy\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.271820856+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestConfirmedJournalDoesNotDisableProxy","Output":"--- PASS: TestConfirmedJournalDoesNotDisableProxy (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.271825453+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestConfirmedJournalDoesNotDisableProxy","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.271828958+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestRealSingBoxConfig"}
+{"Time":"2026-10-10T07:51:42.27183059+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestRealSingBoxConfig","Output":"=== RUN   TestRealSingBoxConfig\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.294530965+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestRealSingBoxConfig","Output":"--- PASS: TestRealSingBoxConfig (0.02s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.294570014+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestRealSingBoxConfig","Elapsed":0.02}
+{"Time":"2026-10-10T07:51:42.29461415+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestOpenRCDisableAlreadyDisabled"}
+{"Time":"2026-10-10T07:51:42.294616694+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestOpenRCDisableAlreadyDisabled","Output":"=== RUN   TestOpenRCDisableAlreadyDisabled\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.294933823+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestOpenRCDisableAlreadyDisabled","Output":"--- PASS: TestOpenRCDisableAlreadyDisabled (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.29493874+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestOpenRCDisableAlreadyDisabled","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.294941995+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestMarkedSSHRouteDriftIsRejected"}
+{"Time":"2026-10-10T07:51:42.294944008+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestMarkedSSHRouteDriftIsRejected","Output":"=== RUN   TestMarkedSSHRouteDriftIsRejected\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.295466496+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestMarkedSSHRouteDriftIsRejected","Output":"--- PASS: TestMarkedSSHRouteDriftIsRejected (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.295485505+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestMarkedSSHRouteDriftIsRejected","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.295532326+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestCommittedJournalCleanedWithoutAlarm"}
+{"Time":"2026-10-10T07:51:42.295534138+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestCommittedJournalCleanedWithoutAlarm","Output":"=== RUN   TestCommittedJournalCleanedWithoutAlarm\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.296021764+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestCommittedJournalCleanedWithoutAlarm","Output":"--- PASS: TestCommittedJournalCleanedWithoutAlarm (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.296037778+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestCommittedJournalCleanedWithoutAlarm","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.29605176+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestTokenInputFailsClosedWithoutTTY"}
+{"Time":"2026-10-10T07:51:42.296053642+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestTokenInputFailsClosedWithoutTTY","Output":"=== RUN   TestTokenInputFailsClosedWithoutTTY\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.297728289+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestTokenInputFailsClosedWithoutTTY","Output":"--- PASS: TestTokenInputFailsClosedWithoutTTY (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.297732736+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestTokenInputFailsClosedWithoutTTY","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.297754248+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestCommittedSwitchCleanupErrorNeverRollsBack"}
+{"Time":"2026-10-10T07:51:42.297756512+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestCommittedSwitchCleanupErrorNeverRollsBack","Output":"=== RUN   TestCommittedSwitchCleanupErrorNeverRollsBack\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.301231205+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestCommittedSwitchCleanupErrorNeverRollsBack","Output":"--- PASS: TestCommittedSwitchCleanupErrorNeverRollsBack (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.301250855+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestCommittedSwitchCleanupErrorNeverRollsBack","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.301255662+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestMLDAndDHCPv6UnicastMaintenance"}
+{"Time":"2026-10-10T07:51:42.301257795+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestMLDAndDHCPv6UnicastMaintenance","Output":"=== RUN   TestMLDAndDHCPv6UnicastMaintenance\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.301302783+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestMLDAndDHCPv6UnicastMaintenance","Output":"--- PASS: TestMLDAndDHCPv6UnicastMaintenance (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.301305457+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestMLDAndDHCPv6UnicastMaintenance","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.301319278+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestTelegramClientIgnoresEnvironmentProxy"}
+{"Time":"2026-10-10T07:51:42.301321181+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestTelegramClientIgnoresEnvironmentProxy","Output":"=== RUN   TestTelegramClientIgnoresEnvironmentProxy\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.301370806+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestTelegramClientIgnoresEnvironmentProxy","Output":"--- PASS: TestTelegramClientIgnoresEnvironmentProxy (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.301381041+02:00","Action":"pass","Package":"example.org/lcg-go-single","Test":"TestTelegramClientIgnoresEnvironmentProxy","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.301384316+02:00","Action":"run","Package":"example.org/lcg-go-single","Test":"TestMarkedControlResolverAvoidsSystemStub"}
+{"Time":"2026-10-10T07:51:42.301385878+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestMarkedControlResolverAvoidsSystemStub","Output":"=== RUN   TestMarkedControlResolverAvoidsSystemStub\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.301524448+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestMarkedControlResolverAvoidsSystemStub","Output":"    main_test.go:599: socket marking unavailable in this container dial udp4 1.1.1.1:53: operation not permitted\n"}
+{"Time":"2026-10-10T07:51:42.301529495+02:00","Action":"output","Package":"example.org/lcg-go-single","Test":"TestMarkedControlResolverAvoidsSystemStub","Output":"--- SKIP: TestMarkedControlResolverAvoidsSystemStub (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:42.301547152+02:00","Action":"skip","Package":"example.org/lcg-go-single","Test":"TestMarkedControlResolverAvoidsSystemStub","Elapsed":0}
+{"Time":"2026-10-10T07:51:42.301568274+02:00","Action":"output","Package":"example.org/lcg-go-single","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-10-10T07:51:43.303383789+02:00","Action":"output","Package":"example.org/lcg-go-single","Output":"ok  \texample.org/lcg-go-single\t1.069s\n"}
+{"Time":"2026-10-10T07:51:43.303429999+02:00","Action":"pass","Package":"example.org/lcg-go-single","Elapsed":1.069}

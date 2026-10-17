@@ -1,0 +1,8 @@
+=== RUN   TestCommitWriteErrorAfterReplacementPreservesBootPolicy
+    main_test.go:1100: published commit reverted startup policy
+--- FAIL: TestCommitWriteErrorAfterReplacementPreservesBootPolicy (0.00s)
+=== RUN   TestCommitWriteErrorBeforeReplacementRestoresBootPolicy
+--- PASS: TestCommitWriteErrorBeforeReplacementRestoresBootPolicy (0.00s)
+FAIL
+exit status 1
+FAIL	example.org/lcg-go-single	0.008s

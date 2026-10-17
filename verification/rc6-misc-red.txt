@@ -1,0 +1,118 @@
+--- FAIL: TestMenuEOFAndSharedOperations (6.03s)
+    --- FAIL: TestMenuEOFAndSharedOperations/eof (3.00s)
+        rc6_misc_test.go:56: menu subprocess did not finish correctly signal: killed context deadline exceeded  
+    --- FAIL: TestMenuEOFAndSharedOperations/partial-form (3.00s)
+        rc6_misc_test.go:56: menu subprocess did not finish correctly signal: killed context deadline exceeded  操作失败: 无法读取终端状态；请在交互终端输入凭据
+            
+    --- FAIL: TestMenuEOFAndSharedOperations/anonymous-add (0.01s)
+        rc6_misc_test.go:56: menu subprocess did not finish correctly exit status 1 <nil> 
+            ====== LCG Go VPS 多出口管理 ======
+            健康策略：alert
+            健康：最近成功=0 出口= 连续失败=3 告警=true
+            状态：已停止
+            当前节点：jp
+            节点数：2
+            SSH端口：[2222]
+            管理IP白名单：[192.0.2.7/32]
+            回滚待确认：否
+            API: 127.0.0.1:19090
+            1. 节点列表 / 切换
+            2. 添加 SOCKS5/HTTP 节点
+            3. 测试节点
+            4. 删除节点
+            5. 启用代理 (180秒确认)
+            6. 验收新SSH后确认（升级保留自启策略）
+            7. 停止代理
+            8. 设置 SSH 保护
+            9. Telegram Bot 设置
+            10. 修复 sing-box 配置
+            0. 退出
+            请选择: 节点ID (英文): 协议(socks5/http): IPv4地址: 端口: 用户名(可空): 
+            ====== LCG Go VPS 多出口管理 ======
+            健康策略：alert
+            健康：最近成功=0 出口= 连续失败=3 告警=true
+            状态：已停止
+            当前节点：jp
+            节点数：2
+            SSH端口：[2222]
+            管理IP白名单：[192.0.2.7/32]
+            回滚待确认：否
+            API: 127.0.0.1:19090
+            1. 节点列表 / 切换
+            2. 添加 SOCKS5/HTTP 节点
+            3. 测试节点
+            4. 删除节点
+            5. 启用代理 (180秒确认)
+            6. 验收新SSH后确认（升级保留自启策略）
+            7. 停止代理
+            8. 设置 SSH 保护
+            9. Telegram Bot 设置
+            10. 修复 sing-box 配置
+            0. 退出
+            请选择: --- FAIL: TestMenuEOFAndSharedOperations (0.00s)
+                rc6_misc_test.go:29: anonymous node was not added without password prompt
+            FAIL
+             操作失败: 无法读取终端状态；请在交互终端输入凭据
+            
+    --- FAIL: TestMenuEOFAndSharedOperations/missing-node (0.00s)
+        rc6_misc_test.go:59: unknown node received no explanation
+    --- FAIL: TestMenuEOFAndSharedOperations/probe-node (0.01s)
+        rc6_misc_test.go:56: menu subprocess did not finish correctly exit status 1 <nil> 
+            ====== LCG Go VPS 多出口管理 ======
+            健康策略：alert
+            健康：最近成功=0 出口= 连续失败=3 告警=true
+            状态：已停止
+            当前节点：jp
+            节点数：2
+            SSH端口：[2222]
+            管理IP白名单：[192.0.2.7/32]
+            回滚待确认：否
+            API: 127.0.0.1:19090
+            1. 节点列表 / 切换
+            2. 添加 SOCKS5/HTTP 节点
+            3. 测试节点
+            4. 删除节点
+            5. 启用代理 (180秒确认)
+            6. 验收新SSH后确认（升级保留自启策略）
+            7. 停止代理
+            8. 设置 SSH 保护
+            9. Telegram Bot 设置
+            10. 修复 sing-box 配置
+            0. 退出
+            请选择: 要测试的节点ID: 
+            ====== LCG Go VPS 多出口管理 ======
+            健康策略：alert
+            健康：最近成功=0 出口= 连续失败=3 告警=true
+            状态：已停止
+            当前节点：jp
+            节点数：2
+            SSH端口：[2222]
+            管理IP白名单：[192.0.2.7/32]
+            回滚待确认：否
+            API: 127.0.0.1:19090
+            1. 节点列表 / 切换
+            2. 添加 SOCKS5/HTTP 节点
+            3. 测试节点
+            4. 删除节点
+            5. 启用代理 (180秒确认)
+            6. 验收新SSH后确认（升级保留自启策略）
+            7. 停止代理
+            8. 设置 SSH 保护
+            9. Telegram Bot 设置
+            10. 修复 sing-box 配置
+            0. 退出
+            请选择: --- FAIL: TestMenuEOFAndSharedOperations (0.00s)
+                rc6_misc_test.go:35: menu bypassed shared node probe 0
+            FAIL
+             操作失败: dial tcp 198.51.100.12:1080: connect: network is unreachable
+            
+--- FAIL: TestRemovingSelectedNodeClearsOldExitEvidence (0.00s)
+    --- FAIL: TestRemovingSelectedNodeClearsOldExitEvidence/fallback (0.00s)
+        rc6_misc_test.go:82: removed node's exit IP still attached to new selection hk 198.51.100.99
+    --- FAIL: TestRemovingSelectedNodeClearsOldExitEvidence/last (0.00s)
+        rc6_misc_test.go:82: removed node's exit IP still attached to new selection  198.51.100.99
+--- FAIL: TestProtectExplicitNoneClearsClientsAndBlankPreserves (0.00s)
+    rc6_misc_test.go:99: explicit clear rejected ParseAddr("none"): unable to parse IP
+FAIL
+FAIL	example.org/lcg-go-single	6.035s
+FAIL

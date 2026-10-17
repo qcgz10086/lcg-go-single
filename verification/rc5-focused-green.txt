@@ -1,0 +1,1 @@
+ok  	example.org/lcg-go-single	0.096s

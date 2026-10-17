@@ -1,0 +1,186 @@
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+--- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints (0.04s)
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref50/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref50/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref50/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref100/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref100/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref100/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref101/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref101/reconcile (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref101/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref101/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref139/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref139/reconcile (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref139/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/main/pref139/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref50/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref50/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref50/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref100/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref100/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref100/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref101/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref101/reconcile (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref101/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref101/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref139/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref139/reconcile (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref139/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section0/254/pref139/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref50/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref50/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref50/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref100/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref100/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref100/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref101/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref101/reconcile (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref101/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref101/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref139/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref139/reconcile (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref139/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/main/pref139/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref50/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref50/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref50/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref100/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref100/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref100/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref101/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref101/reconcile (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref101/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref101/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref139/recovery (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref139/reconcile (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref139/offline (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+    --- FAIL: TestReservedPolicyRulesBlockAllSafetyEntrypoints/section2/254/pref139/capture (0.00s)
+        network_safety_test.go:103: untracked reserved policy rule accepted; must preserve recovery and reject edits
+开机状态已协调：代理未自启且服务/网络无残留，旧运行状态和健康告警已清除。
+--- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints (0.01s)
+    --- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints/table-v4/offline (0.00s)
+        network_safety_test.go:147: reserved resource conflict accepted
+    --- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints/table-v6/offline (0.00s)
+        network_safety_test.go:147: reserved resource conflict accepted
+    --- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints/core-start-v4/offline (0.00s)
+        network_safety_test.go:147: reserved resource conflict accepted
+    --- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints/core-end-v6/offline (0.00s)
+        network_safety_test.go:147: reserved resource conflict accepted
+    --- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints/nft/offline (0.00s)
+        network_safety_test.go:147: reserved resource conflict accepted
+    --- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints/nft/capture (0.00s)
+        network_safety_test.go:147: reserved resource conflict accepted
+    --- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints/foreign-pref-v4/recovery (0.00s)
+        network_safety_test.go:147: reserved resource conflict accepted
+    --- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints/foreign-pref-v4/reconcile (0.00s)
+        network_safety_test.go:147: reserved resource conflict accepted
+    --- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints/foreign-pref-v4/offline (0.00s)
+        network_safety_test.go:147: reserved resource conflict accepted
+    --- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints/foreign-pref-v4/capture (0.00s)
+        network_safety_test.go:147: reserved resource conflict accepted
+    --- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints/foreign-pref-v6/recovery (0.00s)
+        network_safety_test.go:147: reserved resource conflict accepted
+    --- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints/foreign-pref-v6/offline (0.00s)
+        network_safety_test.go:147: reserved resource conflict accepted
+    --- FAIL: TestReservedResourcesBlockAllSafetyEntrypoints/foreign-pref-v6/capture (0.00s)
+        network_safety_test.go:147: reserved resource conflict accepted
+--- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints (0.01s)
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/ip_-N_-4_rule_show/offline (0.00s)
+        network_safety_test.go:171: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/ip_-N_-4_route_show_table_all/offline (0.00s)
+        network_safety_test.go:171: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/ip_-N_-6_rule_show/offline (0.00s)
+        network_safety_test.go:171: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/ip_-N_-6_route_show_table_all/offline (0.00s)
+        network_safety_test.go:171: unknown network state accepted
+    --- FAIL: TestNetworkQueryFailuresBlockAllSafetyEntrypoints/nft_list_ruleset/offline (0.00s)
+        network_safety_test.go:171: unknown network state accepted
+--- FAIL: TestUnreservedThirdPartyResourcesRemainUsable (0.00s)
+    --- FAIL: TestUnreservedThirdPartyResourcesRemainUsable/recovery (0.00s)
+        network_safety_test.go:186: unreserved third-party resource blocked 原生网络恢复未通过，保留恢复记录供watchdog重试；控制台检查 /tmp/TestUnreservedThirdPartyResourcesRemainUsablerecovery1480994041/001/recovery-check.json: lcg_go_ipv6 防护表仍残留
+    --- FAIL: TestUnreservedThirdPartyResourcesRemainUsable/reconcile (0.00s)
+        network_safety_test.go:186: unreserved third-party resource blocked 开机状态协调发现 TUN/防护规则残留，请 recover
+离线选择已保存: hk
+节点保存成功，出口IP: 198.51.100.9
+配置已重建并由 sing-box check 检查。不会自动重启正在运行的代理。
+--- FAIL: TestOfflineEditsKeepFilesOnUntrackedNetworkConflict (0.01s)
+    --- FAIL: TestOfflineEditsKeepFilesOnUntrackedNetworkConflict/switch (0.00s)
+        network_safety_test.go:223: unsafe offline change succeeded
+    --- FAIL: TestOfflineEditsKeepFilesOnUntrackedNetworkConflict/add (0.00s)
+        network_safety_test.go:223: unsafe offline change succeeded
+    --- FAIL: TestOfflineEditsKeepFilesOnUntrackedNetworkConflict/remove (0.00s)
+        network_safety_test.go:223: unsafe offline change succeeded
+    --- FAIL: TestOfflineEditsKeepFilesOnUntrackedNetworkConflict/protect (0.00s)
+        network_safety_test.go:223: unsafe offline change succeeded
+    --- FAIL: TestOfflineEditsKeepFilesOnUntrackedNetworkConflict/repair (0.00s)
+        network_safety_test.go:223: unsafe offline change succeeded
+    --- FAIL: TestOfflineEditsKeepFilesOnUntrackedNetworkConflict/recover-offline (0.00s)
+        network_safety_test.go:223: unsafe offline change succeeded
+--- FAIL: TestRecoveryRetainsEvidenceUntilUntrackedRuleRemoved (0.00s)
+    network_safety_test.go:263: recovery reported success with untracked rule
+FAIL
+FAIL	example.org/lcg-go-single	0.079s
+FAIL

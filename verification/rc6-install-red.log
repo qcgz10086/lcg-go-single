@@ -1,0 +1,323 @@
+test_active_proxy_is_stopped_and_recovered_before_packages (tests.test_install.InstallerTests.test_active_proxy_is_stopped_and_recovered_before_packages) ... 
+  test_active_proxy_is_stopped_and_recovered_before_packages (tests.test_install.InstallerTests.test_active_proxy_is_stopped_and_recovered_before_packages) (osname='debian') ... FAIL
+  test_active_proxy_is_stopped_and_recovered_before_packages (tests.test_install.InstallerTests.test_active_proxy_is_stopped_and_recovered_before_packages) (osname='alpine') ... FAIL
+test_active_upgrade_confirmation_preserves_startup_policy (tests.test_install.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) ... 
+  test_active_upgrade_confirmation_preserves_startup_policy (tests.test_install.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='debian', enabled=False) ... FAIL
+  test_active_upgrade_confirmation_preserves_startup_policy (tests.test_install.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='debian', enabled=True) ... FAIL
+  test_active_upgrade_confirmation_preserves_startup_policy (tests.test_install.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='alpine', enabled=False) ... FAIL
+  test_active_upgrade_confirmation_preserves_startup_policy (tests.test_install.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='alpine', enabled=True) ... FAIL
+test_dependency_failure_rolls_back_active_upgrade (tests.test_install.InstallerTests.test_dependency_failure_rolls_back_active_upgrade) ... 
+  test_dependency_failure_rolls_back_active_upgrade (tests.test_install.InstallerTests.test_dependency_failure_rolls_back_active_upgrade) (osname='debian', stage='apt-update') ... FAIL
+  test_dependency_failure_rolls_back_active_upgrade (tests.test_install.InstallerTests.test_dependency_failure_rolls_back_active_upgrade) (osname='debian', stage='apt-install') ... FAIL
+  test_dependency_failure_rolls_back_active_upgrade (tests.test_install.InstallerTests.test_dependency_failure_rolls_back_active_upgrade) (osname='debian', stage='curl') ... FAIL
+  test_dependency_failure_rolls_back_active_upgrade (tests.test_install.InstallerTests.test_dependency_failure_rolls_back_active_upgrade) (osname='alpine', stage='apk-install') ... FAIL
+test_failed_active_upgrade_restores_running_service (tests.test_install.InstallerTests.test_failed_active_upgrade_restores_running_service) ... ok
+test_failed_new_watchdog_start_restores_both_platforms (tests.test_install.InstallerTests.test_failed_new_watchdog_start_restores_both_platforms) ... ok
+test_failed_new_watchdog_start_restores_migrated_timer (tests.test_install.InstallerTests.test_failed_new_watchdog_start_restores_migrated_timer) ... ok
+test_failed_upgrade_restores_old_files_and_watchdog (tests.test_install.InstallerTests.test_failed_upgrade_restores_old_files_and_watchdog) ... ok
+test_first_install_can_bootstrap_missing_backend (tests.test_install.InstallerTests.test_first_install_can_bootstrap_missing_backend) ... 
+  test_first_install_can_bootstrap_missing_backend (tests.test_install.InstallerTests.test_first_install_can_bootstrap_missing_backend) (osname='debian') ... FAIL
+  test_first_install_can_bootstrap_missing_backend (tests.test_install.InstallerTests.test_first_install_can_bootstrap_missing_backend) (osname='alpine') ... FAIL
+test_first_install_dependency_failure_rolls_back_without_services (tests.test_install.InstallerTests.test_first_install_dependency_failure_rolls_back_without_services) ... 
+  test_first_install_dependency_failure_rolls_back_without_services (tests.test_install.InstallerTests.test_first_install_dependency_failure_rolls_back_without_services) (osname='debian') ... FAIL
+  test_first_install_dependency_failure_rolls_back_without_services (tests.test_install.InstallerTests.test_first_install_dependency_failure_rolls_back_without_services) (osname='alpine') ... FAIL
+test_first_install_stays_disabled (tests.test_install.InstallerTests.test_first_install_stays_disabled) ... 
+  test_first_install_stays_disabled (tests.test_install.InstallerTests.test_first_install_stays_disabled) (osname='debian') ... FAIL
+  test_first_install_stays_disabled (tests.test_install.InstallerTests.test_first_install_stays_disabled) (osname='alpine') ... FAIL
+test_preflight_root_failure_cannot_pass_as_rollback (tests.test_install.InstallerTests.test_preflight_root_failure_cannot_pass_as_rollback) ... ok
+test_rc1_timer_migration_and_failed_upgrade_restore (tests.test_install.InstallerTests.test_rc1_timer_migration_and_failed_upgrade_restore) ... 
+  test_rc1_timer_migration_and_failed_upgrade_restore (tests.test_install.InstallerTests.test_rc1_timer_migration_and_failed_upgrade_restore) (fail=False) ... FAIL
+test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) ... 
+  test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=False, enabled=False) ... FAIL
+  test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=False, enabled=True) ... FAIL
+  test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=True, enabled=False) ... FAIL
+  test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=True, enabled=True) ... FAIL
+  test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=False, enabled=False) ... FAIL
+  test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=False, enabled=True) ... FAIL
+  test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=True, enabled=False) ... FAIL
+  test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=True, enabled=True) ... FAIL
+
+======================================================================
+FAIL: test_active_proxy_is_stopped_and_recovered_before_packages (tests.test_install.InstallerTests.test_active_proxy_is_stopped_and_recovered_before_packages) (osname='debian')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 281, in test_active_proxy_is_stopped_and_recovered_before_packages
+    self.run_case(osname, True, True, True, native_packages=True)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 187, in run_case
+    self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+AssertionError: 1 != 0 : dist/lcg-linux-arm64: OK
+dist/lcg-linux-amd64: OK
+dependency command reached active or unrecovered proxy
+
+
+======================================================================
+FAIL: test_active_proxy_is_stopped_and_recovered_before_packages (tests.test_install.InstallerTests.test_active_proxy_is_stopped_and_recovered_before_packages) (osname='alpine')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 281, in test_active_proxy_is_stopped_and_recovered_before_packages
+    self.run_case(osname, True, True, True, native_packages=True)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 187, in run_case
+    self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+AssertionError: 1 != 0 : dist/lcg-linux-arm64: OK
+dist/lcg-linux-amd64: OK
+dependency command reached active or unrecovered proxy
+
+
+======================================================================
+FAIL: test_active_upgrade_confirmation_preserves_startup_policy (tests.test_install.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='debian', enabled=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 270, in test_active_upgrade_confirmation_preserves_startup_policy
+    self.run_case(osname, True, True, enabled, confirm_after=True)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 192, in run_case
+    self.assertIn('LCG Go v1.1.0-rc6 安装完成', proc.stdout)
+AssertionError: 'LCG Go v1.1.0-rc6 安装完成' not found in 'dist/lcg-linux-arm64: OK\ndist/lcg-linux-amd64: OK\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n已恢复原运行状态并启动独立180秒回滚。警告：程序不能验证SSH会话新旧；请独立新建SSH并登录成功后执行 lcg confirm，保留救援控制台。\n\nLCG Go v1.1.0-rc5 安装完成。备份: /tmp/tmpavilgqu0/root/var/backups/lcg-go/20261015-173819-23\n运行 lcg 配置节点；独立回滚服务已启动。\n'
+
+======================================================================
+FAIL: test_active_upgrade_confirmation_preserves_startup_policy (tests.test_install.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='debian', enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 270, in test_active_upgrade_confirmation_preserves_startup_policy
+    self.run_case(osname, True, True, enabled, confirm_after=True)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 189, in run_case
+    self.assertEqual('lcg-go' in actual['enabled'], enabled and not active)
+AssertionError: True != False
+
+======================================================================
+FAIL: test_active_upgrade_confirmation_preserves_startup_policy (tests.test_install.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='alpine', enabled=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 270, in test_active_upgrade_confirmation_preserves_startup_policy
+    self.run_case(osname, True, True, enabled, confirm_after=True)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 192, in run_case
+    self.assertIn('LCG Go v1.1.0-rc6 安装完成', proc.stdout)
+AssertionError: 'LCG Go v1.1.0-rc6 安装完成' not found in 'dist/lcg-linux-arm64: OK\ndist/lcg-linux-amd64: OK\n\n\n\n\n\n\n\n\n已恢复原运行状态并启动独立180秒回滚。警告：程序不能验证SSH会话新旧；请独立新建SSH并登录成功后执行 lcg confirm，保留救援控制台。\n\nLCG Go v1.1.0-rc5 安装完成。备份: /tmp/tmpnsxiggvc/root/var/backups/lcg-go/20261015-173821-129\n运行 lcg 配置节点；独立回滚服务已启动。\n'
+
+======================================================================
+FAIL: test_active_upgrade_confirmation_preserves_startup_policy (tests.test_install.InstallerTests.test_active_upgrade_confirmation_preserves_startup_policy) (osname='alpine', enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 270, in test_active_upgrade_confirmation_preserves_startup_policy
+    self.run_case(osname, True, True, enabled, confirm_after=True)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 189, in run_case
+    self.assertEqual('lcg-go' in actual['enabled'], enabled and not active)
+AssertionError: True != False
+
+======================================================================
+FAIL: test_dependency_failure_rolls_back_active_upgrade (tests.test_install.InstallerTests.test_dependency_failure_rolls_back_active_upgrade) (osname='debian', stage='apt-update')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 288, in test_dependency_failure_rolls_back_active_upgrade
+    self.run_case(osname, True, True, True, True, True,
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 170, in run_case
+    self.assertTrue(any(item['stage'] == fail_stage for item in checkpoints),
+AssertionError: False is not true : installer did not reach injected failure checkpoint apt-update: dist/lcg-linux-arm64: OK
+dist/lcg-linux-amd64: OK
+dependency command reached active or unrecovered proxy
+
+{"active": ["lcg-go", "lcg-go-watchdog.service"], "enabled": ["lcg-go", "lcg-go-watchdog.service"], "fail_stage": "apt-update", "fake_uid": 0, "require_native_packages": true, "log": [["id", "-u"], ["apt-get", "update"]], "package_states": [{"command": ["apt-get", "update"], "active": ["lcg-go", "lcg-go-watchdog.service"], "recovered": false}], "failure_checkpoints": [{"stage": "package-order", "log_index": 1}]}
+
+======================================================================
+FAIL: test_dependency_failure_rolls_back_active_upgrade (tests.test_install.InstallerTests.test_dependency_failure_rolls_back_active_upgrade) (osname='debian', stage='apt-install')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 288, in test_dependency_failure_rolls_back_active_upgrade
+    self.run_case(osname, True, True, True, True, True,
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 170, in run_case
+    self.assertTrue(any(item['stage'] == fail_stage for item in checkpoints),
+AssertionError: False is not true : installer did not reach injected failure checkpoint apt-install: dist/lcg-linux-arm64: OK
+dist/lcg-linux-amd64: OK
+dependency command reached active or unrecovered proxy
+
+{"active": ["lcg-go", "lcg-go-watchdog.service"], "enabled": ["lcg-go", "lcg-go-watchdog.service"], "fail_stage": "apt-install", "fake_uid": 0, "require_native_packages": true, "log": [["id", "-u"], ["apt-get", "update"]], "package_states": [{"command": ["apt-get", "update"], "active": ["lcg-go", "lcg-go-watchdog.service"], "recovered": false}], "failure_checkpoints": [{"stage": "package-order", "log_index": 1}]}
+
+======================================================================
+FAIL: test_dependency_failure_rolls_back_active_upgrade (tests.test_install.InstallerTests.test_dependency_failure_rolls_back_active_upgrade) (osname='debian', stage='curl')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 288, in test_dependency_failure_rolls_back_active_upgrade
+    self.run_case(osname, True, True, True, True, True,
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 170, in run_case
+    self.assertTrue(any(item['stage'] == fail_stage for item in checkpoints),
+AssertionError: False is not true : installer did not reach injected failure checkpoint curl: dist/lcg-linux-arm64: OK
+dist/lcg-linux-amd64: OK
+dependency command reached active or unrecovered proxy
+
+{"active": ["lcg-go", "lcg-go-watchdog.service"], "enabled": ["lcg-go", "lcg-go-watchdog.service"], "fail_stage": "curl", "fake_uid": 0, "require_native_packages": true, "log": [["id", "-u"], ["apt-get", "update"]], "package_states": [{"command": ["apt-get", "update"], "active": ["lcg-go", "lcg-go-watchdog.service"], "recovered": false}], "failure_checkpoints": [{"stage": "package-order", "log_index": 1}]}
+
+======================================================================
+FAIL: test_dependency_failure_rolls_back_active_upgrade (tests.test_install.InstallerTests.test_dependency_failure_rolls_back_active_upgrade) (osname='alpine', stage='apk-install')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 288, in test_dependency_failure_rolls_back_active_upgrade
+    self.run_case(osname, True, True, True, True, True,
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 170, in run_case
+    self.assertTrue(any(item['stage'] == fail_stage for item in checkpoints),
+AssertionError: False is not true : installer did not reach injected failure checkpoint apk-install: dist/lcg-linux-arm64: OK
+dist/lcg-linux-amd64: OK
+dependency command reached active or unrecovered proxy
+
+{"active": ["lcg-go", "lcg-go-watchdog"], "enabled": ["lcg-go", "lcg-go-watchdog"], "fail_stage": "apk-install", "fake_uid": 0, "require_native_packages": true, "log": [["id", "-u"], ["apk", "add", "--no-cache", "sing-box", "iproute2", "nftables", "curl", "ca-certificates"]], "package_states": [{"command": ["apk", "add", "--no-cache", "sing-box", "iproute2", "nftables", "curl", "ca-certificates"], "active": ["lcg-go", "lcg-go-watchdog"], "recovered": false}], "failure_checkpoints": [{"stage": "package-order", "log_index": 1}]}
+
+======================================================================
+FAIL: test_first_install_can_bootstrap_missing_backend (tests.test_install.InstallerTests.test_first_install_can_bootstrap_missing_backend) (osname='debian')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 294, in test_first_install_can_bootstrap_missing_backend
+    self.run_case(osname, missing_backend=True)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 192, in run_case
+    self.assertIn('LCG Go v1.1.0-rc6 安装完成', proc.stdout)
+AssertionError: 'LCG Go v1.1.0-rc6 安装完成' not found in 'dist/lcg-linux-arm64: OK\ndist/lcg-linux-amd64: OK\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLCG Go v1.1.0-rc5 安装完成。备份: /tmp/tmpb_ldvwp5/root/var/backups/lcg-go/20261015-173828-813\n运行 lcg 配置节点；独立回滚服务已启动。\n'
+
+======================================================================
+FAIL: test_first_install_can_bootstrap_missing_backend (tests.test_install.InstallerTests.test_first_install_can_bootstrap_missing_backend) (osname='alpine')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 294, in test_first_install_can_bootstrap_missing_backend
+    self.run_case(osname, missing_backend=True)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 192, in run_case
+    self.assertIn('LCG Go v1.1.0-rc6 安装完成', proc.stdout)
+AssertionError: 'LCG Go v1.1.0-rc6 安装完成' not found in 'dist/lcg-linux-arm64: OK\ndist/lcg-linux-amd64: OK\n\n\n\n\n\n\nLCG Go v1.1.0-rc5 安装完成。备份: /tmp/tmpa9209q4j/root/var/backups/lcg-go/20261015-173828-857\n运行 lcg 配置节点；独立回滚服务已启动。\n'
+
+======================================================================
+FAIL: test_first_install_dependency_failure_rolls_back_without_services (tests.test_install.InstallerTests.test_first_install_dependency_failure_rolls_back_without_services) (osname='debian')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 299, in test_first_install_dependency_failure_rolls_back_without_services
+    root = self.run_case(osname, fail=True, fail_stage=stage, missing_backend=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 173, in run_case
+    self.assertIn('安装失败，恢复旧管理程序/配置/服务', proc.stderr,
+AssertionError: '安装失败，恢复旧管理程序/配置/服务' not found in '' : rollback_install did not run: dist/lcg-linux-arm64: OK
+dist/lcg-linux-amd64: OK
+simulated apt-update failure
+
+
+======================================================================
+FAIL: test_first_install_dependency_failure_rolls_back_without_services (tests.test_install.InstallerTests.test_first_install_dependency_failure_rolls_back_without_services) (osname='alpine')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 299, in test_first_install_dependency_failure_rolls_back_without_services
+    root = self.run_case(osname, fail=True, fail_stage=stage, missing_backend=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 173, in run_case
+    self.assertIn('安装失败，恢复旧管理程序/配置/服务', proc.stderr,
+AssertionError: '安装失败，恢复旧管理程序/配置/服务' not found in '' : rollback_install did not run: dist/lcg-linux-arm64: OK
+dist/lcg-linux-amd64: OK
+simulated apk-install failure
+
+
+======================================================================
+FAIL: test_first_install_stays_disabled (tests.test_install.InstallerTests.test_first_install_stays_disabled) (osname='debian')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 235, in test_first_install_stays_disabled
+    self.run_case(osname)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 192, in run_case
+    self.assertIn('LCG Go v1.1.0-rc6 安装完成', proc.stdout)
+AssertionError: 'LCG Go v1.1.0-rc6 安装完成' not found in 'dist/lcg-linux-arm64: OK\ndist/lcg-linux-amd64: OK\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLCG Go v1.1.0-rc5 安装完成。备份: /tmp/tmph5qybppj/root/var/backups/lcg-go/20261015-173829-912\n运行 lcg 配置节点；独立回滚服务已启动。\n'
+
+======================================================================
+FAIL: test_first_install_stays_disabled (tests.test_install.InstallerTests.test_first_install_stays_disabled) (osname='alpine')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 235, in test_first_install_stays_disabled
+    self.run_case(osname)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 192, in run_case
+    self.assertIn('LCG Go v1.1.0-rc6 安装完成', proc.stdout)
+AssertionError: 'LCG Go v1.1.0-rc6 安装完成' not found in 'dist/lcg-linux-arm64: OK\ndist/lcg-linux-amd64: OK\n\n\n\n\n\n\nLCG Go v1.1.0-rc5 安装完成。备份: /tmp/tmptmn5n6si/root/var/backups/lcg-go/20261015-173829-950\n运行 lcg 配置节点；独立回滚服务已启动。\n'
+
+======================================================================
+FAIL: test_rc1_timer_migration_and_failed_upgrade_restore (tests.test_install.InstallerTests.test_rc1_timer_migration_and_failed_upgrade_restore) (fail=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 256, in test_rc1_timer_migration_and_failed_upgrade_restore
+    self.run_case('debian', True, False, True, fail, False, True)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 192, in run_case
+    self.assertIn('LCG Go v1.1.0-rc6 安装完成', proc.stdout)
+AssertionError: 'LCG Go v1.1.0-rc6 安装完成' not found in 'dist/lcg-linux-arm64: OK\ndist/lcg-linux-amd64: OK\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLCG Go v1.1.0-rc5 安装完成。备份: /tmp/tmp5gakn1mb/root/var/backups/lcg-go/20261015-173830-995\n运行 lcg 配置节点；独立回滚服务已启动。\n'
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=False, enabled=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 241, in test_upgrade_preserves_enabled_and_active_flags
+    self.run_case(osname, True, active, enabled)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 192, in run_case
+    self.assertIn('LCG Go v1.1.0-rc6 安装完成', proc.stdout)
+AssertionError: 'LCG Go v1.1.0-rc6 安装完成' not found in 'dist/lcg-linux-arm64: OK\ndist/lcg-linux-amd64: OK\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLCG Go v1.1.0-rc5 安装完成。备份: /tmp/tmpinicm2e1/root/var/backups/lcg-go/20261015-173832-1136\n运行 lcg 配置节点；独立回滚服务已启动。\n'
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=False, enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 241, in test_upgrade_preserves_enabled_and_active_flags
+    self.run_case(osname, True, active, enabled)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 192, in run_case
+    self.assertIn('LCG Go v1.1.0-rc6 安装完成', proc.stdout)
+AssertionError: 'LCG Go v1.1.0-rc6 安装完成' not found in 'dist/lcg-linux-arm64: OK\ndist/lcg-linux-amd64: OK\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLCG Go v1.1.0-rc5 安装完成。备份: /tmp/tmpu5cnghoy/root/var/backups/lcg-go/20261015-173832-1187\n运行 lcg 配置节点；独立回滚服务已启动。\n'
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=True, enabled=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 241, in test_upgrade_preserves_enabled_and_active_flags
+    self.run_case(osname, True, active, enabled)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 192, in run_case
+    self.assertIn('LCG Go v1.1.0-rc6 安装完成', proc.stdout)
+AssertionError: 'LCG Go v1.1.0-rc6 安装完成' not found in 'dist/lcg-linux-arm64: OK\ndist/lcg-linux-amd64: OK\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n已恢复原运行状态并启动独立180秒回滚。警告：程序不能验证SSH会话新旧；请独立新建SSH并登录成功后执行 lcg confirm，保留救援控制台。\n\nLCG Go v1.1.0-rc5 安装完成。备份: /tmp/tmp9wxye0on/root/var/backups/lcg-go/20261015-173833-1238\n运行 lcg 配置节点；独立回滚服务已启动。\n'
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='debian', active=True, enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 241, in test_upgrade_preserves_enabled_and_active_flags
+    self.run_case(osname, True, active, enabled)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 189, in run_case
+    self.assertEqual('lcg-go' in actual['enabled'], enabled and not active)
+AssertionError: True != False
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=False, enabled=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 241, in test_upgrade_preserves_enabled_and_active_flags
+    self.run_case(osname, True, active, enabled)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 192, in run_case
+    self.assertIn('LCG Go v1.1.0-rc6 安装完成', proc.stdout)
+AssertionError: 'LCG Go v1.1.0-rc6 安装完成' not found in 'dist/lcg-linux-arm64: OK\ndist/lcg-linux-amd64: OK\n\n\n\n\n\n\n\nLCG Go v1.1.0-rc5 安装完成。备份: /tmp/tmpnsfu_ld6/root/var/backups/lcg-go/20261015-173834-1344\n运行 lcg 配置节点；独立回滚服务已启动。\n'
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=False, enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 241, in test_upgrade_preserves_enabled_and_active_flags
+    self.run_case(osname, True, active, enabled)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 192, in run_case
+    self.assertIn('LCG Go v1.1.0-rc6 安装完成', proc.stdout)
+AssertionError: 'LCG Go v1.1.0-rc6 安装完成' not found in 'dist/lcg-linux-arm64: OK\ndist/lcg-linux-amd64: OK\n\n\n\n\n\n\n\n\nLCG Go v1.1.0-rc5 安装完成。备份: /tmp/tmp0pbj1rub/root/var/backups/lcg-go/20261015-173835-1396\n运行 lcg 配置节点；独立回滚服务已启动。\n'
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=True, enabled=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 241, in test_upgrade_preserves_enabled_and_active_flags
+    self.run_case(osname, True, active, enabled)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 192, in run_case
+    self.assertIn('LCG Go v1.1.0-rc6 安装完成', proc.stdout)
+AssertionError: 'LCG Go v1.1.0-rc6 安装完成' not found in 'dist/lcg-linux-arm64: OK\ndist/lcg-linux-amd64: OK\n\n\n\n\n\n\n\n\n已恢复原运行状态并启动独立180秒回滚。警告：程序不能验证SSH会话新旧；请独立新建SSH并登录成功后执行 lcg confirm，保留救援控制台。\n\nLCG Go v1.1.0-rc5 安装完成。备份: /tmp/tmp456bjdhp/root/var/backups/lcg-go/20261015-173835-1447\n运行 lcg 配置节点；独立回滚服务已启动。\n'
+
+======================================================================
+FAIL: test_upgrade_preserves_enabled_and_active_flags (tests.test_install.InstallerTests.test_upgrade_preserves_enabled_and_active_flags) (osname='alpine', active=True, enabled=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 241, in test_upgrade_preserves_enabled_and_active_flags
+    self.run_case(osname, True, active, enabled)
+  File "/workspace/scratch/094dfaadbad0/work/lcg-go-single/tests/test_install.py", line 189, in run_case
+    self.assertEqual('lcg-go' in actual['enabled'], enabled and not active)
+AssertionError: True != False
+
+----------------------------------------------------------------------
+Ran 13 tests in 17.389s
+
+FAILED (failures=25)

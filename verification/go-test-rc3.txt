@@ -1,0 +1,207 @@
+=== RUN   TestConfigHasControls
+--- PASS: TestConfigHasControls (0.00s)
+=== RUN   TestSecretsAndProtocols
+--- PASS: TestSecretsAndProtocols (0.00s)
+=== RUN   TestRejectHostnameAndDuplicate
+--- PASS: TestRejectHostnameAndDuplicate (0.00s)
+=== RUN   TestBadClientPrefix
+--- PASS: TestBadClientPrefix (0.00s)
+=== RUN   TestBadNode
+--- PASS: TestBadNode (0.00s)
+=== RUN   TestPrefParsing
+--- PASS: TestPrefParsing (0.00s)
+=== RUN   TestIPv4Validation
+--- PASS: TestIPv4Validation (0.00s)
+=== RUN   TestDNSUsesProxyHTTPSWithoutBootstrap
+--- PASS: TestDNSUsesProxyHTTPSWithoutBootstrap (0.00s)
+=== RUN   TestCleanupFailureRetainsRecoveryRecord
+--- PASS: TestCleanupFailureRetainsRecoveryRecord (0.00s)
+=== RUN   TestCleanupNeverDeletesDifferentPort
+--- PASS: TestCleanupNeverDeletesDifferentPort (0.00s)
+=== RUN   TestSwitchFailureRestoresRuntimeConfigState
+=== RUN   TestSwitchFailureRestoresRuntimeConfigState/candidate
+--- PASS: TestSwitchFailureRestoresRuntimeConfigState/candidate (0.00s)
+=== RUN   TestSwitchFailureRestoresRuntimeConfigState/api
+--- PASS: TestSwitchFailureRestoresRuntimeConfigState/api (0.00s)
+=== RUN   TestSwitchFailureRestoresRuntimeConfigState/host
+--- PASS: TestSwitchFailureRestoresRuntimeConfigState/host (0.00s)
+=== RUN   TestSwitchFailureRestoresRuntimeConfigState/state
+--- PASS: TestSwitchFailureRestoresRuntimeConfigState/state (0.00s)
+--- PASS: TestSwitchFailureRestoresRuntimeConfigState (0.01s)
+=== RUN   TestEnableStateWriteFailureStopsNetwork
+--- PASS: TestEnableStateWriteFailureStopsNetwork (0.00s)
+=== RUN   TestAlarmUsesMonotonicTimeAndBootID
+--- PASS: TestAlarmUsesMonotonicTimeAndBootID (0.00s)
+=== RUN   TestIPv6GuardKeepsNDWithoutBroadPrivateException
+--- PASS: TestIPv6GuardKeepsNDWithoutBroadPrivateException (0.00s)
+=== RUN   TestTelegramErrorsNeverExposeToken
+--- PASS: TestTelegramErrorsNeverExposeToken (0.00s)
+=== RUN   TestTelegramClaimIsPersistentAndBotScoped
+--- PASS: TestTelegramClaimIsPersistentAndBotScoped (0.00s)
+=== RUN   TestSwitchSuccessKeepsAllThreeSelections
+切换成功： hk 出口IP: 198.51.100.9
+--- PASS: TestSwitchSuccessKeepsAllThreeSelections (0.00s)
+=== RUN   TestWatchdogRetriesFailedCleanupAndRestoresFiles
+--- PASS: TestWatchdogRetriesFailedCleanupAndRestoresFiles (0.00s)
+=== RUN   TestNativeRouteDriftIsRejected
+--- PASS: TestNativeRouteDriftIsRejected (0.00s)
+=== RUN   TestConfirmedJournalDoesNotDisableProxy
+--- PASS: TestConfirmedJournalDoesNotDisableProxy (0.00s)
+=== RUN   TestRealSingBoxConfig
+--- PASS: TestRealSingBoxConfig (0.02s)
+=== RUN   TestOpenRCDisableAlreadyDisabled
+--- PASS: TestOpenRCDisableAlreadyDisabled (0.00s)
+=== RUN   TestMarkedSSHRouteDriftIsRejected
+--- PASS: TestMarkedSSHRouteDriftIsRejected (0.00s)
+=== RUN   TestCommittedJournalCleanedWithoutAlarm
+--- PASS: TestCommittedJournalCleanedWithoutAlarm (0.00s)
+=== RUN   TestTokenInputFailsClosedWithoutTTY
+--- PASS: TestTokenInputFailsClosedWithoutTTY (0.00s)
+=== RUN   TestCommittedSwitchCleanupErrorNeverRollsBack
+--- PASS: TestCommittedSwitchCleanupErrorNeverRollsBack (0.00s)
+=== RUN   TestMLDAndDHCPv6UnicastMaintenance
+--- PASS: TestMLDAndDHCPv6UnicastMaintenance (0.00s)
+=== RUN   TestTelegramClientIgnoresEnvironmentProxy
+--- PASS: TestTelegramClientIgnoresEnvironmentProxy (0.00s)
+=== RUN   TestMarkedControlResolverAvoidsSystemStub
+    main_test.go:615: socket marking unavailable in this container dial udp4 1.1.1.1:53: operation not permitted
+--- SKIP: TestMarkedControlResolverAvoidsSystemStub (0.00s)
+=== RUN   TestOfflineMutationStateFailurePreservesOldFiles
+=== RUN   TestOfflineMutationStateFailurePreservesOldFiles/add
+--- PASS: TestOfflineMutationStateFailurePreservesOldFiles/add (0.00s)
+=== RUN   TestOfflineMutationStateFailurePreservesOldFiles/remove
+--- PASS: TestOfflineMutationStateFailurePreservesOldFiles/remove (0.00s)
+=== RUN   TestOfflineMutationStateFailurePreservesOldFiles/protect
+--- PASS: TestOfflineMutationStateFailurePreservesOldFiles/protect (0.00s)
+=== RUN   TestOfflineMutationStateFailurePreservesOldFiles/remove-last
+--- PASS: TestOfflineMutationStateFailurePreservesOldFiles/remove-last (0.00s)
+--- PASS: TestOfflineMutationStateFailurePreservesOldFiles (0.01s)
+=== RUN   TestConfirmWithoutPendingTaskMustValidatePersistence
+--- PASS: TestConfirmWithoutPendingTaskMustValidatePersistence (0.00s)
+=== RUN   TestConfirmRejectsInterruptedSwitch
+=== RUN   TestConfirmRejectsInterruptedSwitch/api
+--- PASS: TestConfirmRejectsInterruptedSwitch/api (0.01s)
+=== RUN   TestConfirmRejectsInterruptedSwitch/config
+--- PASS: TestConfirmRejectsInterruptedSwitch/config (0.00s)
+=== RUN   TestConfirmRejectsInterruptedSwitch/state
+--- PASS: TestConfirmRejectsInterruptedSwitch/state (0.00s)
+--- PASS: TestConfirmRejectsInterruptedSwitch (0.01s)
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/#00
+--- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions/#00 (0.00s)
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/switch
+--- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions/switch (0.00s)
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/offline
+--- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions/offline (0.00s)
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/unknown
+--- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions/unknown (0.00s)
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/enable
+--- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions/enable (0.00s)
+=== RUN   TestConfirmRejectsUnsupportedOrUnreadyTransactions/upgrade
+--- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions/upgrade (0.00s)
+--- PASS: TestConfirmRejectsUnsupportedOrUnreadyTransactions (0.02s)
+=== RUN   TestPendingConfirmRevalidatesRuntime
+=== RUN   TestPendingConfirmRevalidatesRuntime/selector
+--- PASS: TestPendingConfirmRevalidatesRuntime/selector (0.00s)
+=== RUN   TestPendingConfirmRevalidatesRuntime/config
+--- PASS: TestPendingConfirmRevalidatesRuntime/config (0.01s)
+=== RUN   TestPendingConfirmRevalidatesRuntime/inactive
+--- PASS: TestPendingConfirmRevalidatesRuntime/inactive (0.00s)
+=== RUN   TestPendingConfirmRevalidatesRuntime/host
+--- PASS: TestPendingConfirmRevalidatesRuntime/host (0.01s)
+=== RUN   TestPendingConfirmRevalidatesRuntime/routes
+--- PASS: TestPendingConfirmRevalidatesRuntime/routes (0.00s)
+=== RUN   TestPendingConfirmRevalidatesRuntime/missing-ip
+--- PASS: TestPendingConfirmRevalidatesRuntime/missing-ip (0.00s)
+--- PASS: TestPendingConfirmRevalidatesRuntime (0.03s)
+=== RUN   TestAlreadyConfirmedRevalidatesRuntime
+=== RUN   TestAlreadyConfirmedRevalidatesRuntime/host
+--- PASS: TestAlreadyConfirmedRevalidatesRuntime/host (0.00s)
+=== RUN   TestAlreadyConfirmedRevalidatesRuntime/routes
+--- PASS: TestAlreadyConfirmedRevalidatesRuntime/routes (0.00s)
+=== RUN   TestAlreadyConfirmedRevalidatesRuntime/missing-ip
+--- PASS: TestAlreadyConfirmedRevalidatesRuntime/missing-ip (0.00s)
+--- PASS: TestAlreadyConfirmedRevalidatesRuntime (0.01s)
+=== RUN   TestUpgradeConfirmPreservesBootPolicy
+=== RUN   TestUpgradeConfirmPreservesBootPolicy/alpine=false/enabled=false
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+确认成功；开机启动: false（升级保留原策略）。
+已确认，节点、配置、出口、管理回程及开机启动策略一致。无需重复确认。
+--- PASS: TestUpgradeConfirmPreservesBootPolicy/alpine=false/enabled=false (0.01s)
+=== RUN   TestUpgradeConfirmPreservesBootPolicy/alpine=false/enabled=true
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+确认成功；开机启动: true（升级保留原策略）。
+已确认，节点、配置、出口、管理回程及开机启动策略一致。无需重复确认。
+--- PASS: TestUpgradeConfirmPreservesBootPolicy/alpine=false/enabled=true (0.01s)
+=== RUN   TestUpgradeConfirmPreservesBootPolicy/alpine=true/enabled=false
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+确认成功；开机启动: false（升级保留原策略）。
+已确认，节点、配置、出口、管理回程及开机启动策略一致。无需重复确认。
+--- PASS: TestUpgradeConfirmPreservesBootPolicy/alpine=true/enabled=false (0.01s)
+=== RUN   TestUpgradeConfirmPreservesBootPolicy/alpine=true/enabled=true
+已临时启动；180秒内在新SSH连接执行 lcg confirm。独立服务负责超时恢复。
+确认成功；开机启动: true（升级保留原策略）。
+已确认，节点、配置、出口、管理回程及开机启动策略一致。无需重复确认。
+--- PASS: TestUpgradeConfirmPreservesBootPolicy/alpine=true/enabled=true (0.01s)
+--- PASS: TestUpgradeConfirmPreservesBootPolicy (0.04s)
+=== RUN   TestTelegramConfirmCannotCommitActivation
+--- PASS: TestTelegramConfirmCannotCommitActivation (0.00s)
+=== RUN   TestConfirmRejectsInterruptedEnableBeforeReady
+=== RUN   TestConfirmRejectsInterruptedEnableBeforeReady/service
+--- PASS: TestConfirmRejectsInterruptedEnableBeforeReady/service (0.00s)
+=== RUN   TestConfirmRejectsInterruptedEnableBeforeReady/before-state
+--- PASS: TestConfirmRejectsInterruptedEnableBeforeReady/before-state (0.00s)
+=== RUN   TestConfirmRejectsInterruptedEnableBeforeReady/after-state
+--- PASS: TestConfirmRejectsInterruptedEnableBeforeReady/after-state (0.01s)
+--- PASS: TestConfirmRejectsInterruptedEnableBeforeReady (0.02s)
+=== RUN   TestConfirmStartupFailureRestoresPreviousPolicy
+--- PASS: TestConfirmStartupFailureRestoresPreviousPolicy (0.01s)
+=== RUN   TestConfirmCannotCommitAfterSlowStartupOperation
+--- PASS: TestConfirmCannotCommitAfterSlowStartupOperation (1.11s)
+=== RUN   TestCommitWriteErrorAfterReplacementPreservesBootPolicy
+已确认，节点、配置、出口、管理回程及开机启动策略一致。无需重复确认。
+--- PASS: TestCommitWriteErrorAfterReplacementPreservesBootPolicy (0.01s)
+=== RUN   TestCommitWriteErrorBeforeReplacementRestoresBootPolicy
+--- PASS: TestCommitWriteErrorBeforeReplacementRestoresBootPolicy (0.01s)
+=== RUN   TestCLIRejectsPasswordArgumentsBeforeAnyAction
+--- PASS: TestCLIRejectsPasswordArgumentsBeforeAnyAction (0.00s)
+=== RUN   TestLastNodeDeleteFailureRetainsOldState
+--- PASS: TestLastNodeDeleteFailureRetainsOldState (0.00s)
+=== RUN   TestRecoveryFailureKeepsAlarmAndRetries
+--- PASS: TestRecoveryFailureKeepsAlarmAndRetries (0.00s)
+=== RUN   TestRecoveryDetectsResidueAndPreservesForeignChanges
+=== RUN   TestRecoveryDetectsResidueAndPreservesForeignChanges/false
+--- PASS: TestRecoveryDetectsResidueAndPreservesForeignChanges/false (0.00s)
+=== RUN   TestRecoveryDetectsResidueAndPreservesForeignChanges/true
+--- PASS: TestRecoveryDetectsResidueAndPreservesForeignChanges/true (0.00s)
+--- PASS: TestRecoveryDetectsResidueAndPreservesForeignChanges (0.00s)
+=== RUN   TestHealthPolicyAlertAndExplicitNative
+=== RUN   TestHealthPolicyAlertAndExplicitNative/alert
+健康告警：连续3次失败，策略=alert: proxy disconnected
+--- PASS: TestHealthPolicyAlertAndExplicitNative/alert (0.00s)
+=== RUN   TestHealthPolicyAlertAndExplicitNative/native
+健康告警：连续3次失败，策略=native: proxy disconnected
+--- PASS: TestHealthPolicyAlertAndExplicitNative/native (0.00s)
+--- PASS: TestHealthPolicyAlertAndExplicitNative (0.01s)
+=== RUN   TestOfflineCrashRecoveryDoesNotStopNetwork
+--- PASS: TestOfflineCrashRecoveryDoesNotStopNetwork (0.00s)
+=== RUN   TestRecoveryWithoutSnapshotStillChecksNativeNetwork
+--- PASS: TestRecoveryWithoutSnapshotStillChecksNativeNetwork (0.00s)
+=== RUN   TestAPIFailureDoesNotPermitOfflineMutationOnActiveState
+--- PASS: TestAPIFailureDoesNotPermitOfflineMutationOnActiveState (0.00s)
+=== RUN   TestCommittedJournalDoesNotEraseNewRecoveryAlarm
+--- PASS: TestCommittedJournalDoesNotEraseNewRecoveryAlarm (0.00s)
+=== RUN   TestOfflineMutationRequiresActualStoppedService
+--- PASS: TestOfflineMutationRequiresActualStoppedService (0.00s)
+=== RUN   TestStartupRepairsMismatchAndRejectsUnfinishedOfflineJournal
+--- PASS: TestStartupRepairsMismatchAndRejectsUnfinishedOfflineJournal (0.01s)
+=== RUN   TestHealthSuccessClearsAlarmAndRecordsLastExit
+--- PASS: TestHealthSuccessClearsAlarmAndRecordsLastExit (0.00s)
+=== RUN   TestRecoveryRejectsCoreRoutingResidue
+=== RUN   TestRecoveryRejectsCoreRoutingResidue/9000:_from_all_lookup_2022
+--- PASS: TestRecoveryRejectsCoreRoutingResidue/9000:_from_all_lookup_2022 (0.00s)
+=== RUN   TestRecoveryRejectsCoreRoutingResidue/default_dev_eth0_table_2022
+--- PASS: TestRecoveryRejectsCoreRoutingResidue/default_dev_eth0_table_2022 (0.00s)
+--- PASS: TestRecoveryRejectsCoreRoutingResidue (0.00s)
+PASS
+ok  	example.org/lcg-go-single	2.386s
